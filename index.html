@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<!-- SEO:START -->
+	<title>Phasmophobia Journal+ | Ghost Evidence &amp; Investigation Guide</title>
+	<meta name="description" content="Use Journal+ to track Phasmophobia evidence, compare ghost traits, and look up equipment, cursed possessions, and investigation objectives.">
+	<meta name="application-name" content="Phasmophobia Journal+">
+	<meta name="robots" content="index, follow, max-image-preview:large">
+	<meta name="theme-color" content="#a52491">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Phasmophobia Journal+">
+	<meta property="og:title" content="Phasmophobia Journal+ | Ghost Evidence &amp; Investigation Guide">
+	<meta property="og:description" content="Use Journal+ to track Phasmophobia evidence, compare ghost traits, and look up equipment, cursed possessions, and investigation objectives.">
+	<meta property="og:image" content="assets/journal%20plus.png">
+	<meta property="og:image:type" content="image/png">
+	<meta property="og:image:width" content="1920">
+	<meta property="og:image:height" content="1080">
+	<meta property="og:image:alt" content="Phasmophobia Journal+ banner with glowing lettering and ghostly handprints">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Phasmophobia Journal+ | Ghost Evidence &amp; Investigation Guide">
+	<meta name="twitter:description" content="Use Journal+ to track Phasmophobia evidence, compare ghost traits, and look up equipment, cursed possessions, and investigation objectives.">
+	<meta name="twitter:image" content="assets/journal%20plus.png">
+	<meta name="twitter:image:alt" content="Phasmophobia Journal+ banner with glowing lettering and ghostly handprints">
+	<script type="application/ld+json">
+	{"@context":"https://schema.org","@type":"WebSite","name":"Phasmophobia Journal+","description":"Use Journal+ to track Phasmophobia evidence, compare ghost traits, and look up equipment, cursed possessions, and investigation objectives.","image":"assets/journal%20plus.png","inLanguage":"en"}
+	</script>
+	<!-- SEO:END -->
+	<link rel="icon" type="image/png" href="assets/favicon.png">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="journal" aria-label="Journal">
+		<nav class="section-tabs" aria-label="Website shortcuts">
+			<button class="section-tab active" type="button" data-target-page="1" aria-current="page">Home</button>
+			<button class="section-tab" type="button" data-target-page="7">Items</button>
+			<button class="section-tab" type="button" data-target-page="15">Overview</button>
+			<button class="section-tab" type="button" data-target-page="17">Media</button>
+			<button class="section-tab" type="button" data-target-page="23">Evidence</button>
+			<button class="section-tab" type="button" data-target-page="25">Ghosts</button>
+			<button class="section-tab" type="button" data-target-page="57">About Website</button>
+		</nav>
+		<div class="page pageleft" id="left-page" aria-label="Left page"><div class="page-content" id="left-content"></div></div>
+		<div class="page pageright" id="right-page" aria-label="Right page"><div class="page-content" id="right-content"></div>
+		</div>
+		<div class="page pageextra" id="extra-page">
+			<aside class="ghost-info" id="ghost-info" aria-label="Selected ghost information" hidden></aside>
+			<div class="ghost-scrollbar" id="ghost-scrollbar" aria-hidden="true"><span class="ghost-scroll-track"></span><span class="ghost-scroll-progress"><span class="ghost-scroll-head"></span></span></div>
+		</div>
+		<div class="mobile-page-position" aria-label="Journal page position">
+			<span id="mobile-page-label">Page 1 of 58</span>
+			<input id="mobile-page-range" type="range" min="1" max="58" step="1" value="1" aria-label="Go to page">
+		</div>
+		<button class="arrow arrow-left" id="previous" type="button" aria-label="Previous pages"><span aria-hidden="true">&lt;</span></button>
+		<button class="arrow arrow-right" id="next" type="button" aria-label="Next pages"><span aria-hidden="true">&gt;</span></button>
+	</div>
+	<section class="page-library" aria-label="Editable page content">
+		<article class="page-data" data-page="1">
+			<div class="page-copy remake-toc-page"><h2>Contents</h2><nav class="toc-list" aria-label="Journal contents">
+				<button class="toc-link" type="button" data-jump-page="3"><span>Introduction</span><span>3</span></button>
+				<button class="toc-link" type="button" data-jump-page="5"><span>Sanity</span><span>5</span></button>
+				<button class="toc-link" type="button" data-jump-page="6"><span>Tools</span><span>6</span></button>
+				<button class="toc-link" type="button" data-jump-page="7"><span>Payments</span><span>7</span></button>
+				<button class="toc-link" type="button" data-jump-page="8"><span>Cursed Possessions</span><span>8</span></button>
+				<button class="toc-link" type="button" data-jump-page="13"><span>Gathering Evidence</span><span>13</span></button>
+				<button class="toc-link" type="button" data-jump-page="15"><span>Case</span><span>15</span></button>
+				<button class="toc-link" type="button" data-jump-page="17"><span>Media</span><span>17</span></button>
+				<button class="toc-link" type="button" data-jump-page="23"><span>Evidence</span><span>23</span></button>
+				<button class="toc-link" type="button" data-jump-page="25"><span>Ghost Types</span><span>25</span></button>
+				<button class="toc-link" type="button" data-jump-page="27"><span>Aswang</span><span>27</span></button>
+				<button class="toc-link" type="button" data-jump-page="28"><span>Banshee</span><span>28</span></button>
+				<button class="toc-link" type="button" data-jump-page="29"><span>Dayan</span><span>29</span></button>
+				<button class="toc-link" type="button" data-jump-page="30"><span>Deildegast</span><span>30</span></button>
+				<button class="toc-link" type="button" data-jump-page="31"><span>Demon</span><span>31</span></button>
+				<button class="toc-link" type="button" data-jump-page="32"><span>Deogen</span><span>32</span></button>
+				<button class="toc-link" type="button" data-jump-page="33"><span>Gallu</span><span>33</span></button>
+				<button class="toc-link" type="button" data-jump-page="34"><span>Goryo</span><span>34</span></button>
+				<button class="toc-link" type="button" data-jump-page="35"><span>Hantu</span><span>35</span></button>
+			</nav></div>
+			<span class="page-footer-number">1</span>
+		</article>
+		<article class="page-data" data-page="2">
+			<div class="page-copy remake-toc-page remake-toc-continuation"><h2>Contents</h2><nav class="toc-list" aria-label="Journal contents continued">
+				<button class="toc-link" type="button" data-jump-page="36"><span>Jinn</span><span>36</span></button>
+				<button class="toc-link" type="button" data-jump-page="37"><span>Kormos</span><span>37</span></button>
+				<button class="toc-link" type="button" data-jump-page="38"><span>Mare</span><span>38</span></button>
+				<button class="toc-link" type="button" data-jump-page="39"><span>Moroi</span><span>39</span></button>
+				<button class="toc-link" type="button" data-jump-page="40"><span>Myling</span><span>40</span></button>
+				<button class="toc-link" type="button" data-jump-page="41"><span>Obake</span><span>41</span></button>
+				<button class="toc-link" type="button" data-jump-page="42"><span>Obambo</span><span>42</span></button>
+				<button class="toc-link" type="button" data-jump-page="43"><span>Oni</span><span>43</span></button>
+				<button class="toc-link" type="button" data-jump-page="44"><span>Onryo</span><span>44</span></button>
+				<button class="toc-link" type="button" data-jump-page="45"><span>Phantom</span><span>45</span></button>
+				<button class="toc-link" type="button" data-jump-page="46"><span>Poltergeist</span><span>46</span></button>
+				<button class="toc-link" type="button" data-jump-page="47"><span>Raiju</span><span>47</span></button>
+				<button class="toc-link" type="button" data-jump-page="48"><span>Revenant</span><span>48</span></button>
+				<button class="toc-link" type="button" data-jump-page="49"><span>Shade</span><span>49</span></button>
+				<button class="toc-link" type="button" data-jump-page="50"><span>Spirit</span><span>50</span></button>
+				<button class="toc-link" type="button" data-jump-page="51"><span>Thaye</span><span>51</span></button>
+				<button class="toc-link" type="button" data-jump-page="52"><span>The Mimic</span><span>52</span></button>
+				<button class="toc-link" type="button" data-jump-page="53"><span>The Twins</span><span>53</span></button>
+				<button class="toc-link" type="button" data-jump-page="54"><span>Wraith</span><span>54</span></button>
+				<button class="toc-link" type="button" data-jump-page="55"><span>Yokai</span><span>55</span></button>
+				<button class="toc-link" type="button" data-jump-page="56"><span>Yurei</span><span>56</span></button>
+				<button class="toc-link" type="button" data-jump-page="57"><span>About Website</span><span>57</span></button>
+				<button class="toc-link" type="button" data-jump-page="58"><span>Settings</span><span>58</span></button>
+			</nav></div>
+			<span class="page-footer-number">2</span>
+		</article>
+		<article class="page-data" data-page="3">
+			<div class="page-copy intro-left">
+				<h2>Introduction</h2>
+				<p>Ghosts are spirits formed from violent or sudden deaths, and can haunt locations for up to 1000 years.</p>
+				<p>They feed on people’s fear.</p>
+				<p>Evidence of paranormal activity is high in demand, but acquiring evidence is an extremely dangerous task.</p>
+				<p>It’s your job to enter haunted locations and gather as much paranormal evidence as possible.</p>
+				<p>Don’t outstay your welcome and get out as soon as you’re finished.</p>
+			</div>
+			<span class="page-footer-number">3</span>
+		</article>
+		<article class="page-data" data-page="4">
+			<div class="page-copy intro-right">
+				<p>To identify the ghost, compare its strengths and weaknesses with your observations.</p>
+				<p>This guide will help you understand what you need to do to survive.</p>
+			</div>
+			<span class="page-footer-number">4</span>
+		</article>
+		<article class="page-data" data-page="5">
+			<div class="page-copy intro-left">
+				<h2>Sanity</h2>
+				<p>During paranormal investigations, you will need to maintain your sanity. Stand in lit areas, avoid looking at paranormal entities and be time efficient. All ghost types prey on weaker minds so make sure you’re careful.</p>
+				<p>Use the first few minutes to find the ghost room, set up your equipment and collect evidence before your sanity drops further.</p>
+				<p>If your Sanity becomes too low, we recommend you leave.</p>
+			</div>
+			<span class="page-footer-number">5</span>
+		</article>
+		<article class="page-data" data-page="6">
+			<div class="page-copy tools-page">
+				<h2>Tools</h2>
+				<h3>Smudging</h3>
+				<p>Certain herbs and natural materials cause ghosts to become weaker. You can use this to your advantage, just grab some Incense and burn them near the Ghost.</p>
+				<h3>Media</h3>
+				<p>Try to fill the media pages in the journal with photographs, videos and sounds of different paranormal activity. Capturing unique media will reward you with more money at the end of the contract.</p>
+				<h3>Tracking movement</h3>
+				<p>You can use sensors, sound and salt to track where the ghost is moving. Creating an optimal surveillance area is key to keeping track of the ghost’s location.</p>
+			</div>
+			<span class="page-footer-number">6</span>
+		</article>
+		<article class="page-data" data-page="7">
+			<div class="page-copy payments-page">
+				<h2>Payments</h2>
+				<h3>Investigation Bonus</h3>
+				<p>Make sure to complete the main objective of finding the Ghost Type, as this will give you double rewards for your optional objectives, as well as a small sum of extra money on top!</p>
+				<h3>Perfect Investigation Bonus</h3>
+				<p>If you complete the above, all side objectives, collect the Bone, and fill the Journal with unique Media, you will receive an even larger reward!</p>
+				<h3>Reward Multipliers</h3>
+				<p>After your rewards have been totalled, they will be multiplied by your difficulty multiplier. The harder the difficulty, the higher the multiplier!</p>
+			</div>
+			<span class="page-footer-number">7</span>
+		</article>
+		<article class="page-data" data-page="8">
+			<div class="page-copy possessions-page">
+				<h2>Cursed Possessions</h2>
+				<p>You will always find a cursed possession during each contract. Each item has been reported to have paranormal abilities that can help you investigate.</p>
+				<p>Be warned, using these items will lower your sanity. Make sure you’re sane enough, otherwise they may break and initiate an attack from the ghost.</p>
+				<div class="ouija-heading"><h3>Ouija Board</h3><button class="journal-show-details" type="button" data-extra-content="ouija-question-content" data-extra-title="Ouija Board Questions">(Show Details)</button></div>
+				<p>These commonly found wooden boards can be used to communicate with ghosts. If you find one, activate it by placing down a planchette (a heart shaped wooden slate) and use your voice to ask a question.</p>
+				<p>Certain questions may lower your sanity more than others, and make sure you say “goodbye” when you’re finished, to close the connection with the ghost.</p>
+				<img class="possession-image" src="assets/possessions/ouija.png" alt="Ouija Board">
+				<template id="ouija-question-content"><div class="ouija-overview">
+					<h3>Activation</h3>
+					<p>Activate the board by interacting with it when it is not held, or toggle it while holding it. The planchette drops onto the board when it activates. A current bug means an ongoing setup phase is cancelled only after a valid phrase is recognized, not when the board is activated.</p>
+					<h3>Questioning</h3>
+					<p>Use voice chat or the text UI to ask questions. With voice chat, the activated board recognizes voice input within 5 m on the same floor. The text UI appears when the board is activated; choose one of three categories, then a question, or say goodbye. The UI cannot be exited without saying goodbye or breaking the board. Throwing the board while holding it automatically deactivates it.</p>
+					<p>The player asking must be inside the investigation area, but does not need to be in the ghost’s favorite or current room. A recognized question moves the planchette and generates EMF Level 2 at the board. If the ghost has EMF Level 5 as evidence, there is a 33% chance to receive that reading for each question. Ghost shyness does not affect Ouija responses. No response means the board is inactive or the phrase was not recognized. Text questions have about a 2.5-second click cooldown; voice chat has no cooldown beyond voice recognition limits.</p>
+					<h3>Deactivation and Breaking</h3>
+					<p>Any nearby player can say “Goodbye” to deactivate the board; the planchette disappears and the board can be left safely. It also deactivates automatically if the holder leaves the investigation area.</p>
+					<p>The board burns and breaks, starting a cursed hunt, if no player is within 5 m of an active board, the asking player lacks the sanity needed to pay for a question, or someone says “Hide and seek” (or a similar phrase). If nobody is inside when it breaks, it will not start a hunt, but later hunts will be extended.</p>
+					<h3>Media</h3>
+					<p>When the planchette moves to answer, a Ouija Board video and sound can be recorded with a Video Camera and Sound Recorder. Each piece of media can reward up to $7 and 7 XP.</p>
+				</div><table class="ouija-question-table">
+					<thead><tr><th>Category</th><th>Questions</th><th>Answers</th><th>Drain</th></tr></thead>
+					<tbody>
+						<tr><th>Location</th><td>“Where are you?”; “What is your favorite room?”; “Where is your room?”; “What is your room?”</td><td>Ghost’s current room</td><td>50%</td></tr>
+						<tr><th>Proximity</th><td>“Are you here?”; “Are you close?”</td><td>Yes if within 4 m of the board; otherwise No</td><td>20%</td></tr>
+						<tr><th>Bone location</th><td>“Where is your body?”; “Where did you die?”; “Where is the bone?”</td><td>Room containing the bone</td><td>20%</td></tr>
+						<tr><th>Room count</th><td>“How many are in this room?”; “How many people are in this room?”; “How many people are here?”; “How many ghosts are in this room?”; “How many ghosts are here?”; “Are you alone?”; “Are we alone?”; “Who is here?”; “Who is in this room?”</td><td>Alive players in your room, plus one if the ghost is there (1–5)</td><td>20%</td></tr>
+						<tr><th>Shyness</th><td>“Do you talk to everyone?”; “Do you like groups?”; “Do you like crowds?”</td><td>No if it only responds to people alone on Spirit Box; otherwise Yes</td><td>20%</td></tr>
+						<tr><th>Age</th><td>“How old are you?”; “What is your age?”; “Are you old?”; “Are you young?”</td><td>Age 10–89; a Thaye can exceed this as it ages</td><td>5%</td></tr>
+						<tr><th>Death</th><td>“How long have you been dead?”; “How many years ago did you die?”; “How long have you been here?”; “How long ago did you die?”; “When did you die?”</td><td>Years dead (50–999)</td><td>5%</td></tr>
+						<tr><th>Sanity</th><td>“What is my sanity?”; “How is my sanity?”; “How crazy am I?”; “How insane am I?”; “Am I crazy?”; “Am I insane?”</td><td>Normal: Healthy (≥81%), Good (61–80%), Average (41–60%), Bad (21–40%), Awful (≤20%). Crazy/insane: Not Very (≥51%), Very (21–50%), Insane (≤20%). Am I: No (≥91%), Maybe (21–90%), Yes (≤20%). Uses sanity after drain.</td><td>5%</td></tr>
+						<tr><th>Method of death</th><td>“How did you die?”; “What killed you?”; “What was your cause of death?”</td><td>Accident, Choked, Drowned, Fell, Murder, Shot, Slipped</td><td>5%</td></tr>
+						<tr><th>Feeling</th><td>“How do you feel?”; “How are you?”; “What’s up?”; “Are you okay?”; “Do you feel alright?”</td><td>Angry, Cold, Empty, Excited, Hurt, Lonely, Sad, Scared, Sick, Strong, Weak</td><td>5%</td></tr>
+						<tr><th>Purpose</th><td>“Why are you here?”; “What are you doing?”; “What do you want?”; “What is your purpose?”</td><td>Hatred, Kill, Lonely, Lost, Love, Peace, Revenge, Scared, Trapped, You</td><td>5%</td></tr>
+						<tr><th>Joke</th><td>“Knock knock”; “Marco”</td><td>“Who’s there”; “Polo”</td><td>5%</td></tr>
+						<tr><th>Hide and seek</th><td>“Hide and seek”</td><td>Counts down 5 to 0, breaks the board, then starts a cursed hunt</td><td>No drain</td></tr>
+					</tbody>
+				</table></template>
+			</div>
+			<span class="page-footer-number">8</span>
+		</article>
+		<article class="page-data" data-page="9">
+			<div class="page-copy possessions-page">
+				<div class="ouija-heading"><h3>Haunted Mirror</h3><button class="journal-show-details" type="button" data-extra-content="haunted-mirror-content" data-extra-title="Haunted Mirror Details">(Show Details)</button></div>
+				<p>If you find this oval shaped mirror lying around, you can use it to find the room where the ghost is most commonly found. Pick it up and activate it to peer into the spectral realm.</p>
+				<p>Careful; seeing into this realm will drain your sanity rapidly.</p>
+				<div class="possession-image-row" aria-label="Cursed possession pictures"><img src="assets/possessions/mirror.png" alt="Haunted Mirror"><img src="assets/possessions/doll.png" alt="Voodoo Doll"></div>
+				<template id="haunted-mirror-content"><div class="haunted-mirror-details">
+					<p>The mirror can be toggled while inside the investigation area. It will be automatically deactivated when brought outside.</p>
+					<p>When activated, the haunted mirror shows a live, sweeping panorama of the favorite room, viewed from the center of one of its colliders. Cross-reference the view to locate the room. Lights, moved items, equipment, and other players are visible; your own model is not.</p>
+					<p>The mirror also gives a faint glow to see into the favorite room. All players can see this glow, even when they are not looking into the mirror. It can help confirm the room and show other players where it is.</p>
+					<p>Each use, including raising but not lowering the mirror, drains sanity at 7.5% per second or 20%, whichever is higher. Using it for less than about 2.67 seconds still drains at least 20% sanity.</p>
+					<p>The mirror cracks visually and audibly and starts a cursed hunt if:</p>
+					<ul><li>Your sanity reaches 0% while looking into the mirror.</li><li>A player activates it while below 20% sanity.</li></ul>
+				</div></template>
+				<div class="ouija-heading"><h3>Voodoo Doll</h3><button class="journal-show-details" type="button" data-extra-content="voodoo-doll-content" data-extra-title="Voodoo Doll Details">(Show Details)</button></div>
+				<p>These eerie, cute dolls are known for causing harm to others.</p>
+				<p>Picking one up and activating it will force the ghost to interact with the environment. Pins are chosen at random, and certain pins seem to affect you more than it affects the ghost.</p>
+				<template id="voodoo-doll-content"><div class="haunted-mirror-details">
+					<p>Interacting with the voodoo doll randomly pushes one of its 10 pins into the doll. The ghost performs an interaction, and your sanity drops by 5%.</p>
+					<p>Forced interactions can include EMF Level 5 and Ultraviolet sources, but cannot produce Ghost Writing or extinguish a fire source.</p>
+					<p>If the heart pin is pushed in, your sanity drops by 10% and the ghost starts a cursed hunt.</p>
+					<p>If you interact with the doll at 0% sanity, all remaining pins are pushed in and a cursed hunt also occurs.</p>
+				</div></template>
+			</div>
+			<span class="page-footer-number">9</span>
+		</article>
+		<article class="page-data" data-page="10">
+			<div class="page-copy possessions-page">
+				<div class="ouija-heading"><h3>Summoning Circle</h3><button class="journal-show-details" type="button" data-extra-content="summoning-circle-content" data-extra-title="Summoning Circle Details">(Show Details)</button></div>
+				<p>Some locations have pentagrams drawn in blood, surrounded by blood red candles. Lighting all five candles will summon the ghost and trap it temporarily; perfect for taking photos.</p>
+				<p>Make sure you escape before the ghost breaks free.</p>
+				<div class="possession-image-row" aria-label="Cursed possession pictures"><img src="assets/possessions/circle.png" alt="Summoning Circle"><img src="assets/possessions/box.png" alt="Music Box"></div>
+				<template id="summoning-circle-content"><div class="haunted-mirror-details">
+					<p>Light all five red candles by aiming at each one and pressing Secondary Use with a lit igniter or firelight. Each lit candle deducts 16% sanity from nearby players. Ghosts cannot light these candles.</p>
+					<p>The ghost can blow out summoning circle candles like regular firelights. They do not self-extinguish, except when lit while the player has less than 16% sanity. Relighting an extinguished candle drains another 16% sanity from nearby players.</p>
+					<p>When all five candles are lit, the ghost appears in full form facing the closest player. A Shade has a 50% chance to appear as a shadow. The ghost stays motionless and unable to kill for 5 seconds; this counts as a ghost event. The exit door locks as soon as the last candle is lit. After the event, lights in the ghost’s current room turn off and it immediately starts a cursed hunt, with no extra 1-second grace period. The circle cannot be used again.</p>
+					<p>If a candle is lit while individual sanity is below 16%:</p>
+					<ul><li>If it is not the last candle, it extinguishes after a short delay.</li><li>If it is the last candle, the ghost event is skipped and the cursed hunt begins after a 1-second grace period.</li></ul>
+					<p>If the last candle is lit during a hunt, the ghost is instead teleported to the center of the circle and may kill nearby players. This does not reset the current hunt timer, but future hunts are extended as usual.</p>
+				</div></template>
+				<div class="ouija-heading"><h3>Music Box</h3><button class="journal-show-details" type="button" data-extra-content="music-box-content" data-extra-title="Music Box Details">(Show Details)</button></div>
+				<p>This intricate little music box has been created with the sole purpose of communicating with the dead.</p>
+				<p>Holding the box and activating it starts playing a spectral song; if you listen closely the ghost can sometimes be heard singing along to this haunting melody.</p>
+				<p>Don’t get too close, you may interrupt its musical trance and anger it.</p>
+				<template id="music-box-content"><div class="haunted-mirror-details">
+					<p>Picking up the music box opens it but does not activate it. Press Primary Use to activate it. This ends the setup phase early if one is in progress. The music box cannot be activated during a hunt and can only be used once.</p>
+					<p>If the ghost is within 20 m on small maps, 30 m on medium maps, or 40 m on large maps, it sings along while invisible, revealing its current location.</p>
+					<p>If the box is within 5 m of the ghost, it triggers a ghost event: the ghost manifests and walks toward the box. The box can be held or placed on the floor. Placing it down is the only safe way to discard it without triggering a cursed hunt before the ghost event. The box closes when it stops playing.</p>
+					<h3>Cursed Hunt</h3>
+					<p>A cursed hunt starts while using the music box if:</p>
+					<ul><li>The ghost’s head is within 1 m of the box.</li><li>The ghost walks during the box-triggered ghost event for more than 5 seconds.</li><li>The box is thrown while the tune is playing.</li><li>The player reaches or is already at 0% sanity.</li></ul>
+					<p>A hunt can be avoided by ensuring no one is inside the investigation area when a hunt-triggering event occurs. Future hunts will be extended if the breaking method would have caused a cursed hunt. If the music ends without the ghost coming close enough, the box closes automatically. If the box is brought near the ghost just before the music stops, the ghost disappears when the music ends.</p>
+					<p>While the box is playing, the ghost can still start a standard hunt if normal hunt conditions are met; this is not a cursed hunt.</p>
+					<h3>Other Effects</h3>
+					<p>Players within 3 m of an active music box lose sanity at 2.6% per second, up to 77% over the full song. This affects everyone in range, regardless of who activated it.</p>
+					<p>Until the box-triggered ghost event occurs, the ghost can continue roaming, interacting, using abilities, and performing regular events or hunts. It will not deliberately walk toward the box from out of range, but it may roam close enough to trigger the ghost event.</p>
+					<p>If brought outside, the box closes. If it is playing, sanity drain pauses but the music technically continues. It reopens and works normally when brought back inside.</p>
+					<h3>Ghost Differences</h3>
+					<ul><li>A Shade may appear as a black shadow instead of its full form while walking toward the box.</li><li>For a Yokai, a cursed hunt triggered when the ghost reaches the box starts when its head is within 0.5 m instead of 1 m.</li></ul>
+				</div></template>
+			</div>
+			<span class="page-footer-number">10</span>
+		</article>
+		<article class="page-data" data-page="11">
+			<div class="page-copy tarot-page">
+				<div class="tarot-heading"><h2>Tarot Cards</h2><button class="journal-show-details" type="button" data-extra-content="tarot-cards-content" data-extra-title="Tarot Cards Details">(Show Details)</button></div>
+				<p>These mystical cards are the most intriguing item we’ve found during previous investigations.</p>
+				<p>Each deck contains ten random cards that all have different paranormal properties. When drawn they can trigger different effects on the team and on any nearby ghost.</p>
+				<p>Whilst they can be useful, they can also have negative effects, such as: sanity drain, ghost attacks, and even death.</p>
+				<p>Many of these cards are still yet to be discovered, who knows what’s possible.</p>
+				<img class="possession-image" src="assets/possessions/tarot.png" alt="Tarot Cards">
+				<template id="tarot-cards-content"><div class="haunted-mirror-details tarot-details">
+					<p>Tarot cards can be picked up with an empty hand, one card drawn at a time, and can only be drawn inside the investigation area. Each deck contains 10 randomly generated cards. Each card burns away in a uniquely colored flame after use. Card types have independent draw chances, so some may repeat or not appear in a deck.</p>
+					<p>After all 10 cards are used, no more can be drawn during that contract. All future hunts are extended by 20 seconds when the deck is used up, even if no Death card was drawn.</p>
+					<table class="tarot-card-table">
+						<thead><tr><th>Card</th><th>Effect</th><th>Burn Color</th><th>Draw Chance</th></tr></thead>
+						<tbody>
+							<tr><th><img src="assets/tarot-cards/the-tower.png" alt="The Tower tarot card">The Tower</th><td>Doubles all potential ghost activity for 20 seconds.</td><td>Blue</td><td>20%</td></tr>
+							<tr><th><img src="assets/tarot-cards/wheel-of-fortune.png" alt="Wheel of Fortune tarot card">Wheel of Fortune</th><td>Green flame: gain 25% sanity. Red flame: lose 25% sanity. Each outcome has an equal chance.</td><td>Green or Red</td><td>20%</td></tr>
+							<tr><th><img src="assets/tarot-cards/the-fool.png" alt="The Fool tarot card">The Fool</th><td>First selects another random card with equal chances, then turns into The Fool as it burns. No effect is applied. Always drawn during hunts.</td><td>Light Purple</td><td>17%; 100% during hunts</td></tr>
+							<tr><th><img src="assets/tarot-cards/the-devil.png" alt="The Devil tarot card">The Devil</th><td>Triggers a ghost event toward the player nearest to the ghost.</td><td>Pink</td><td>10%</td></tr>
+							<tr><th><img src="assets/tarot-cards/death.png" alt="Death tarot card">Death</th><td>Triggers a cursed hunt.</td><td>Purple</td><td>10%</td></tr>
+							<tr><th><img src="assets/tarot-cards/the-hermit.png" alt="The Hermit tarot card">The Hermit</th><td>Forces the ghost to its favorite room and prevents roaming for 90 seconds. Hunts and ghost events can still occur.</td><td>Cyan</td><td>10%</td></tr>
+							<tr><th><img src="assets/tarot-cards/the-sun.png" alt="The Sun tarot card">The Sun</th><td>Sets the player’s sanity to 100%.</td><td>Yellow</td><td>5%</td></tr>
+							<tr><th><img src="assets/tarot-cards/the-moon.png" alt="The Moon tarot card">The Moon</th><td>Sets the player’s sanity to 0%.</td><td>White</td><td>5%</td></tr>
+							<tr><th><img src="assets/tarot-cards/the-high-priestess.png" alt="The High Priestess tarot card">The High Priestess</th><td>Revives the first deceased player in lobby join order at their death location. If no one is dead, it revives the next player who dies. Multiple draws do not stack.</td><td>Light Yellow</td><td>2%</td></tr>
+							<tr><th><img src="assets/tarot-cards/the-hanged-man.png" alt="The Hanged Man tarot card">The Hanged Man</th><td>Instantly kills the player and does not burn afterward. With Friendly Ghost enabled, the real card cannot be drawn, but may appear as a possibility from The Fool.</td><td>N/A</td><td>1%</td></tr>
+						</tbody>
+					</table>
+				</div></template>
+			</div>
+			<span class="page-footer-number">11</span>
+		</article>
+		<article class="page-data" data-page="12">
+			<div class="page-copy monkey-paw-page">
+				<div class="tarot-heading"><h2>Monkey Paw</h2><button class="journal-show-details" type="button" data-extra-content="monkey-paw-content" data-extra-title="Monkey Paw Details">(Show Details)</button></div>
+				<p>This mummified monkeys paw seems to grant a number of wishes depending on how many fingers are lifted when it’s found.</p>
+				<p>It seems to be unique, compared to the other Cursed Possessions we’ve found, in that each wish has different consequences. Will you tamper with fate and change your future?</p>
+				<template id="monkey-paw-content"><div class="haunted-mirror-details monkey-paw-details">
+					<p>The Monkey Paw grants wishes according to the difficulty reward multiplier: 0×–1× gives 5 wishes; 1.01×–2× gives 4; 2.01× or higher gives 3.</p>
+					<p>It can only be used inside the investigation area. Wishes can be made through voice chat or the text UI. Press Primary Use to open the UI, choose one of three categories, then choose a wish; press Primary Use again to exit. By voice, any recognized wish may be granted. Every wish has a negative side effect, with severity depending on the wish.</p>
+					<p>Recognizing a valid phrase (even one that is not a valid wish), or entering or leaving the investigation area, makes the fingers twitch. When a wish is granted, one finger bends. When all fingers are bent, the paw cannot be used again.</p>
+					<p>Wish tags found around Sunny Meadows can record wishes in the journal when picked up. Weather and Anything tags, and the Monkey Paw’s own tag, do not record a wish. Finding a tag is not required to use its wish. Each wish can only be used once per contract, regardless of who wishes.</p>
+					<table class="monkey-wish-table">
+						<thead><tr><th>Wish</th><th>Effects</th><th>Tag location</th></tr></thead>
+						<tbody>
+							<tr class="wish-category"><th colspan="3">Ghost</th></tr>
+							<tr><th>I wish to see the ghost</th><td>Triggers a summoning ghost event at the ghost’s current location and immediately locks all exit doors. After 5 seconds, a cursed hunt begins and the wisher’s vision is obscured by dark fog until the hunt ends.</td><td>Manager Office</td></tr>
+							<tr><th>I wish for activity<br>I wish the ghost would do something</th><td>Doubles ghost activity for 2 minutes. The fuse box permanently breaks, and all exit doors lock for 2 minutes.</td><td>Chapel</td></tr>
+							<tr><th>I wish the ghost was trapped<br>I wish to trap the ghost</th><td>Applies an Incense cleansing effect and teleports the ghost to its favorite room. Doors connected to that room and the wisher’s room lock for 60 seconds. There is a 25% chance the wisher’s room doors stay locked for 60 seconds plus the hunt grace period. The ghost cannot hunt, roam, or use abilities for 60 seconds; then it starts a standard hunt.</td><td>Female Dorm Room</td></tr>
+							<tr class="wish-category"><th colspan="3">Player</th></tr>
+							<tr><th>I wish for sanity<br>I wish to be sane</th><td>Sets every player to 50% sanity. Passive sanity drain is multiplied by 1.5 for the rest of the contract, and the ghost’s favorite room changes to a random room, even for a Goryo.</td><td>Kitchen</td></tr>
+							<tr><th>I wish to be safe</th><td>Unblocks the nearest blocked hiding spot on the same floor. Lights in the wisher’s room shatter. For the rest of the contract, the ghost can hear the wisher and sense their active electronics at any distance, including across floors.</td><td>Matron Office 1</td></tr>
+							<tr><th>I wish to leave</th><td>Unlocks all exit doors at any time, including during hunts. The wisher’s speed is reduced and gradually returns over 5 seconds; vision is also reduced during this time.</td><td>Hospital Wing</td></tr>
+							<tr class="wish-category"><th colspan="3">Other</th></tr>
+							<tr><th>I wish for life<br>I wish to revive my friend</th><td>Revives the first deceased player in lobby join order at their death location, with a 50% chance of killing the wisher. Cannot be used if no player is dead.</td><td>Classroom</td></tr>
+							<tr><th>I wish for knowledge</th><td>Removes one incorrect evidence type and its associated ghosts from the wisher’s journal. The ghost teleports to a random location in the wisher’s previous room and starts a cursed hunt. The wisher’s vision is covered in dark fog and hearing is muffled until death or the contract ends.</td><td>Restricted Area</td></tr>
+							<tr><th>I wish for weather<br>Clear Sky  |  Fog  |  Rain  |  Snow  |  Sunrise</th><td>Changes the weather. All players are temporarily blinded and the wisher loses 25% sanity. Rain has an equal chance of being light or heavy. Cannot be wished for below 25% sanity.</td><td>Morgue</td></tr>
+							<tr><th>I wish for anything</th><td>Randomly grants one of the wishes above except Knowledge and Weather. Fails if it selects a wish already granted.</td><td>Waiting Room</td></tr>
+						</tbody>
+					</table>
+					<p>Voice recognition can interpret some unintended phrases as valid wishes, including silly wishes.</p>
+				</div></template>
+				<h3>Found wishes:</h3>
+				<div class="wish-grid" aria-label="Found wishes grid">
+					<div>I wish to see the ghost</div><div>I wish for activity</div>
+					<div>I wish for sanity</div><div>I wish the ghost was trapped</div>
+					<div>I wish for life</div><div>I wish to be safe</div>
+					<div>I wish to leave</div><div>I wish for knowledge</div>
+					<img class="wish-paw-image" src="assets/possessions/paw.png" alt="Monkey Paw">
+				</div>
+			</div>
+			<span class="page-footer-number">12</span>
+		</article>
+		<article class="page-data" data-page="13">
+			<div class="page-copy evidence-left">
+				<h2>Gathering Evidence</h2>
+				<div class="evidence-heading"><h3>EMF Level 5</h3><button class="journal-show-details evidence-show-details" type="button" data-evidence-detail="EMF Level 5">(Show Details)</button></div>
+				<p>Some Ghosts leave Electro Magnetic Fields (EMF) when they interact with things. Look out for extra strong readings that reach level 5.</p>
+				<div class="evidence-heading"><h3>Spirit Box</h3><button class="journal-show-details evidence-show-details" type="button" data-evidence-detail="Spirit Box">(Show Details)</button></div>
+				<p>Only certain ghosts will talk through a Spirit Box when asked a question with your voice. Make sure the lights are turned off.</p>
+				<div class="evidence-heading"><h3>Freezing Temperatures</h3><button class="journal-show-details evidence-show-details" type="button" data-evidence-detail="Freezing Temperatures">(Show Details)</button></div>
+				<p>All ghosts make rooms cold, however, some have been known to make the temperature drop extremely fast.</p>
+				<div class="evidence-heading"><h3>Ultraviolet</h3><button class="journal-show-details evidence-show-details" type="button" data-evidence-detail="Ultraviolet">(Show Details)</button></div>
+				<p>Some Ghosts have been known to leave fingerprints on objects such as doors and light switches, as well as leaving footprints after stepping in Salt. These can be revealed with a UV light.</p>
+				<div class="evidence-heading"><h3>Ghost Orb</h3><button class="journal-show-details evidence-show-details" type="button" data-evidence-detail="Ghost Orb">(Show Details)</button></div>
+				<p>Small floating orbs of light, only visible through a camera.</p>
+				<div class="evidence-heading ghost-writing-evidence-heading"><h3>Ghost Writing</h3><button class="journal-show-details evidence-show-details" type="button" data-evidence-detail="Ghost Writing">(Show Details)</button></div>
+				<p>Some Ghosts are able to write inside of books if given the proper tools to do so.</p>
+				<div class="evidence-heading"><h3>D.O.T.S Projector</h3><button class="journal-show-details evidence-show-details" type="button" data-evidence-detail="D.O.T.S. Projector">(Show Details)</button></div>
+				<p>A laser grid of light that can reveal the silhouette of a ghost.</p>
+			</div>
+			<span class="page-footer-number">13</span>
+		</article>
+		<article class="page-data" data-page="14">
+			<div class="page-copy optional-equipment-page">
+				<h2>Optional Equipment</h2>
+				<div class="optional-equipment-grid">
+					<div class="optional-equipment-entry"><div class="evidence-heading"><h3>Sanity Medication</h3><button class="journal-show-details optional-show-details" type="button" data-extra-content="optional-sanity-medication" data-extra-title="Sanity Medication">(Show Details)</button></div><p>Restores sanity; Tier III also provides a short sprint boost.</p></div>
+					<div class="optional-equipment-entry"><div class="evidence-heading"><h3>Igniter</h3><button class="journal-show-details optional-show-details" type="button" data-extra-content="optional-igniter" data-extra-title="Igniter">(Show Details)</button></div><p>Lights Incense, Firelights, and some map campfires.</p></div>
+					<div class="optional-equipment-entry"><div class="evidence-heading"><h3>Firelight</h3><button class="journal-show-details optional-show-details" type="button" data-extra-content="optional-firelight" data-extra-title="Firelight">(Show Details)</button></div><p>Provides light and reduces passive sanity drain nearby.</p></div>
+					<div class="optional-equipment-entry"><div class="evidence-heading"><h3>Incense</h3><button class="journal-show-details optional-show-details" type="button" data-extra-content="optional-incense" data-extra-title="Incense">(Show Details)</button></div><p>Temporarily prevents hunts and blinds a ghost during a hunt.</p></div>
+					<div class="optional-equipment-entry"><div class="evidence-heading"><h3>Photo Camera</h3><button class="journal-show-details optional-show-details" type="button" data-extra-content="optional-photo-camera" data-extra-title="Photo Camera">(Show Details)</button></div><p>Photographs ghosts, interactions, and other evidence for rewards.</p></div>
+					<div class="optional-equipment-entry"><div class="evidence-heading"><h3>Sound Recorder</h3><button class="journal-show-details optional-show-details" type="button" data-extra-content="optional-sound-recorder" data-extra-title="Sound Recorder">(Show Details)</button></div><p>Records paranormal sounds for journal media and rewards.</p></div>
+					<div class="optional-equipment-entry"><div class="evidence-heading"><h3>Head Gear</h3><button class="journal-show-details optional-show-details" type="button" data-extra-content="optional-headgear" data-extra-title="Head Gear">(Show Details)</button></div><p>Wearable camera, light, or night vision, depending on tier.</p></div>
+					<div class="optional-equipment-entry"><div class="evidence-heading"><h3>Parabolic Microphone</h3><button class="journal-show-details optional-show-details" type="button" data-extra-content="optional-parabolic" data-extra-title="Parabolic Microphone">(Show Details)</button></div><p>Amplifies distant sounds in the direction you aim it.</p></div>
+					<div class="optional-equipment-entry"><div class="evidence-heading"><h3>Motion Sensor</h3><button class="journal-show-details optional-show-details" type="button" data-extra-content="optional-motion-sensor" data-extra-title="Motion Sensor">(Show Details)</button></div><p>Tracks movement and reports detections to the truck map.</p></div>
+					<div class="optional-equipment-entry"><div class="evidence-heading"><h3>Sound Sensor</h3><button class="journal-show-details optional-show-details" type="button" data-extra-content="optional-sound-sensor" data-extra-title="Sound Sensor">(Show Details)</button></div><p>Monitors an area and sends detected sounds to the truck.</p></div>
+					<div class="optional-equipment-entry"><div class="evidence-heading"><h3>Salt</h3><button class="journal-show-details optional-show-details" type="button" data-extra-content="optional-salt" data-extra-title="Salt">(Show Details)</button></div><p>Shows where ghosts walk and can reveal UV footprints.</p></div>
+					<div class="optional-equipment-entry"><div class="evidence-heading"><h3>Crucifix</h3><button class="journal-show-details optional-show-details" type="button" data-extra-content="optional-crucifix" data-extra-title="Crucifix">(Show Details)</button></div><p>Blocks a hunt attempt when the ghost is within its range.</p></div>
+					<div class="optional-equipment-entry"><div class="evidence-heading"><h3>Tripod</h3><button class="journal-show-details optional-show-details" type="button" data-extra-content="optional-tripod" data-extra-title="Tripod">(Show Details)</button></div><p>Holds a Video Camera and helps keep it aimed and upright.</p></div>
+					<div class="optional-equipment-entry"><div class="evidence-heading"><h3>Dowsing Rods</h3><button class="journal-show-details optional-show-details" type="button" data-extra-content="optional-dowsing-rods" data-extra-title="Dowsing Rods">(Show Details)</button></div><p>Points toward the Bone during a contract.</p></div>
+				</div>
+			</div>
+			<template id="optional-crucifix"><p>Tier I: 3 m range and 1 charge. Tier II: 4 m range and 2 charges. Tier III: 5 m range and 2 charges; an unused Tier III can also stop a cursed hunt, consuming both charges.</p><p>It only blocks a hunt attempt if the ghost is within range and on the same floor. It cannot stop a hunt that has already begun. Demons get 50% more range from each tier.</p></template>
+			<template id="optional-dowsing-rods"><p>Use the rods to locate the Bone. Tiers I and II work while standing still; Tier III can be used while walking.</p><p>When the rods cross, move in that direction and check again as you get closer. Tier II tilts up or down when the Bone is on another floor. Tier III points more precisely and only crosses when facing the Bone.</p></template>
+			<template id="optional-firelight"><p>All tiers reduce passive sanity drain while lit within 2 m. Tier I lasts 5 minutes and reduces drain by 33%. Tier II lasts 10 minutes and reduces drain by 50%; it can be placed. Tier III reduces drain by 66%, can be placed, lasts for the contract, and is waterproof.</p><p>Tier I and II can go out in heavy rain; Tier III cannot. Ghosts can blow out a firelight after its cooldown. Firelights are not electronic and do not attract ghosts during hunts.</p></template>
+			<template id="optional-headgear"><p>Tier I is a head-mounted camera that streams to the truck and supports night vision. Tier II is a weak LED light. Tier III is night-vision goggles that let you see around you, with some visual distortion.</p><p>Head Gear occupies no hand slot. Toggle it with the Special key. Active Head Gear is electronic and can attract the ghost during hunts; the Tier I camera feed is useful to teammates watching from the truck.</p></template>
+			<template id="optional-igniter"><p>Tier I: 10 matches, each burns for 10 seconds. Tier II lighter: 5 minutes of fuel. Tier III lighter: 10 minutes and waterproof.</p><p>Use an Igniter to light Incense and Firelights; it can also light campfires on Maple Lodge Campsite and Camp Woodwind. Tier I and II are extinguished by heavy rain outside. Tier III works in rain. The Igniter has its own slot, leaving room for three other held items.</p></template>
+			<template id="optional-incense"><p>Burning it within range prevents the ghost from starting regular hunts for 90 seconds (180 seconds for a Spirit, 60 for a Demon). Range and burn time: Tier I 3 m / 5 seconds; Tier II 4 m / 6 seconds; Tier III 5 m / 7 seconds.</p><p>During a hunt it blinds the ghost for about 5 seconds, making it wander and unable to detect or kill players. Tier II additionally halves its speed; Tier III stops it in place. Incense does not stop an active hunt or prevent a cursed hunt. Moroi gets 50% longer effects per tier.</p></template>
+			<template id="optional-motion-sensor"><p>Tier I mounts on a wall or floor and detects anything crossing its line beam. Tier II adds a conical beam mode and a direct audio indicator. Tier III is floor-only with a 1.5 m sphere; it rotates toward the ghost and only ghosts trigger it.</p><p>Detections flash the sensor and mark its area green on the truck map for 6 seconds. Place sensors across room boundaries to trace the ghost's route.</p></template>
+			<template id="optional-parabolic"><p>Tier I detects sounds up to 20 m ahead. Tier II reaches 30 m and adds a screen showing sound levels. Tier III adds a directional sonar display and can detect one floor above or below you.</p><p>It amplifies ghost sounds and many environmental sounds through walls, within a forward cone. You must be inside the building. Banshee screams and Moroi-cursing paranormal sounds can be heard with it.</p></template>
+			<template id="optional-photo-camera"><p>All tiers take photos of ghosts, interactions, and evidence. Tier I has a 3 second delay between photos. Tier II reduces this to 2 seconds and adds a preview display. Tier III reduces it to 1 second and has high resistance to paranormal interference.</p><p>Only the first five labeled photos count for rewards in a contract. The first photo of a category is unique; later photos of the same category are duplicates and earn less money.</p></template>
+			<template id="optional-salt"><p>Tier I places 2 small piles. Tier II places 3 longer pink piles that are easier for the ghost to cross. Tier III places 3 long black piles; during a hunt they slow the ghost by 50% for 2 seconds, and outside hunts they briefly make it turn back.</p><p>A disturbed pile is not UV evidence by itself. A ghost with available Ultraviolet evidence may leave temporary UV footprints as it walks after stepping in salt. Wraiths and enraged Gallus ignore salt.</p></template>
+			<template id="optional-sanity-medication"><p>All tiers restore the same amount based on difficulty: 40% on Amateur, 35% Intermediate, 30% Professional, 25% Nightmare, and 20% Insanity. Custom difficulty sets its own amount. Medication cannot be taken above 95% sanity.</p><p>Tier I restores over 20 seconds. Tiers II and III restore over 10 seconds. Tier III also keeps sprint stamina full for 10 seconds. Medication is consumed after use.</p></template>
+			<template id="optional-sound-recorder"><p>Record nearby paranormal sounds and review them in the Journal's Media tab. Aim at a sound and start recording when it occurs; ghost sounds and evidence interactions can qualify.</p><p>Higher recorder tiers improve the recording quality and media reward. The recorder is reusable; recordings are separate media from photos and video.</p></template>
+			<template id="optional-sound-sensor"><p>Place it on a flat surface, then monitor its coverage and audio from the truck. Tier I offers 5 m and 10 m ranges. Tier II adds a 15 m range. Tier III can switch between forward cone, side-facing, and spherical coverage.</p><p>Detected sounds appear on the Sound Monitor with their volume and sensor source. Player voice chat is excluded; the sensor is electronic.</p></template>
+			<template id="optional-tripod"><p>Place a Video Camera on top, then carry and set down the tripod to aim the camera at rooms or activity. Higher tiers are more stable; Tier II and III have a motorized mount that can be rotated from the truck computer.</p><p>A tripod reduces the chance that a ghost knocks over the camera. It is especially useful when there is no good shelf or table for a camera.</p></template>
+			<span class="page-footer-number">14</span>
+		</article>
+		<article class="page-data" data-page="15">
+			<div class="page-copy case-page">
+				<h2 class="case-title"><span>Case</span><span id="case-number">#1</span></h2>
+				<div class="case-details">
+					<div class="case-person-details"><div>Name: <span id="case-gender">♀</span></div><div id="case-person">—</div></div>
+					<div class="case-response"><div>Responds to:</div><div>We’re unsure...</div></div>
+				</div>
+				<h3 class="items-heading">Items we’ve found:</h3>
+				<div class="found-items-space">
+					<div class="found-item-row">
+						<img class="found-item-icon key-icon" src="assets/House Key.png" alt="House key">
+						<span>Main Door Key</span>
+					</div>
+					<div class="found-item-row">
+						<img class="found-item-icon bone-icon" src="assets/bone.png" alt="Bone">
+						<span>Bone</span>
+					</div>
+				</div>
+				<div class="case-objectives-heading"><h3 class="objectives-heading">Optional Objectives</h3><button class="journal-show-details optional-objectives-details" type="button">(Show Details)</button></div>
+				<div class="objective-list">
+					<div><span>#1</span> Capture 3 unique photos with a Photo Camera</div>
+					<div><span>#2</span> Detect a ghost presence with a Motion Sensor</div>
+					<div><span>#3</span> Capture a photo of the ghost</div>
+				</div>
+			</div>
+			<span class="page-footer-number">15</span>
+		</article>
+		<article class="page-data" data-page="16">
+			<div class="page-copy media-page">
+				<h2>Capturing Media</h2>
+				<p>Photograph, film or record different events to earn rewards for unique media. Try these examples to get started.</p>
+				<div class="media-detail-heading"><h3>Photos</h3><button class="journal-show-details media-show-details" type="button" data-media-details="photo">(Show Details)</button><span>:</span></div>
+				<ul>
+					<li>Ghost Writing</li>
+					<li>Burned Crucifix</li>
+					<li>Different ghost forms</li>
+				</ul>
+				<div class="media-detail-heading"><h3>Video Recordings</h3><button class="journal-show-details media-show-details" type="button" data-media-details="video">(Show Details)</button><span>:</span></div>
+				<ul>
+					<li>Doors and objects moving</li>
+					<li>Ghost orbs</li>
+					<li>Lights flickering</li>
+				</ul>
+				<div class="media-detail-heading"><h3>Sound Recordings</h3><button class="journal-show-details media-show-details" type="button" data-media-details="sound">(Show Details)</button><span>:</span></div>
+				<ul>
+					<li>Paranormal Sounds</li>
+					<li>Ghosts during hunts or events</li>
+					<li>Spirit box responses</li>
+				</ul>
+			</div>
+			<span class="page-footer-number">16</span>
+		</article>
+		<article class="page-data" data-page="17">
+			<div class="page-copy photo-page">
+				<div class="photo-heading">
+					<h2>Media - Photos</h2>
+					<div class="photo-count"><svg class="trash-icon" aria-hidden="true" viewBox="0 0 24 24"><path fill="#fff" d="M9 3h6l1 2h5v2H3V5h5l1-2zm-3 6h12l-1 12H7L6 9zm4 2v8h1v-8h-1zm3 0v8h1v-8h-1z"/></svg> 3/3</div>
+				</div>
+				<div class="photo-gallery photo-gallery-left" aria-label="Photo evidence">
+					<article class="photo-entry">
+						<img src="assets/photo bone.png" alt="Photo of a bone">
+						<div class="photo-details"><div><span>Value:</span><strong>$5</strong></div><div><span>Tier Bonus:</span><strong>$2</strong></div><div><span>Unique</span></div></div>
+						<img class="seal-stamp" src="assets/seal.png" alt="">
+					</article>
+					<article class="photo-entry">
+						<img src="assets/photo ouija board.png" alt="Photo of a Ouija Board">
+						<div class="photo-details"><div><span>Value:</span><strong>$5</strong></div><div><span>Tier Bonus:</span><strong>$2</strong></div><div><span>Unique</span></div></div>
+						<img class="seal-stamp" src="assets/seal.png" alt="">
+					</article>
+				</div>
+			</div>
+			<span class="page-footer-number">17</span>
+		</article>
+		<article class="page-data" data-page="18">
+			<div class="page-copy photo-page photo-page-continuation photo-page-right-gallery">
+				<div class="photo-gallery photo-gallery-right" aria-label="More photo evidence">
+					<article class="photo-entry">
+						<img src="assets/photo ghost writing.png" alt="Photo of Ghost Writing">
+						<div class="photo-details"><div><span>Value:</span><strong>$10</strong></div><div><span>Tier Bonus:</span><strong>$2</strong></div><div><span>Unique</span></div></div>
+						<img class="seal-stamp" src="assets/seal.png" alt="">
+					</article>
+					<article class="photo-entry">
+						<img src="assets/photo empty.png" alt="Photo of a ghost shadow">
+						<div class="photo-details"><div><span>Value:</span><strong>$0</strong></div><div><span>Tier Bonus:</span><strong>$0</strong></div><div aria-hidden="true"></div></div>
+					</article>
+					<article class="photo-entry">
+						<img src="assets/photo footprint.png" alt="Photo of UV footprints">
+						<div class="photo-details"><div><span>Value:</span><strong>$5</strong></div><div><span>Tier Bonus:</span><strong>$2</strong></div><div><span>Unique</span></div></div>
+						<img class="seal-stamp" src="assets/seal.png" alt="">
+					</article>
+				</div>
+			</div>
+			<span class="page-footer-number">18</span>
+		</article>
+		<article class="page-data" data-page="19">
+			<div class="page-copy photo-page">
+				<div class="photo-heading">
+					<h2>Media - Videos</h2>
+					<div class="photo-count"><svg class="trash-icon" aria-hidden="true" viewBox="0 0 24 24"><path fill="#fff" d="M9 3h6l1 2h5v2H3V5h5l1-2zm-3 6h12l-1 12H7L6 9zm4 2v8h1v-8h-1zm3 0v8h1v-8h-1z"/></svg> 3/3</div>
+				</div>
+				<div class="video-gallery" aria-label="Video evidence">
+					<article class="video-entry">
+						<div class="video-top">
+							<img src="assets/video salt.png" alt="Filmstrip showing disturbed salt">
+							<div class="video-caption"><span>Disturbed Salt</span><time>00:12:08:23</time></div>
+						</div>
+						<div class="video-details"><div><span>Value:</span><strong>$10</strong></div><div><span>Tier Bonus:</span><strong>$2</strong></div><div><span>Unique</span></div></div>
+						<img class="seal-stamp" src="assets/seal.png" alt="">
+					</article>
+					<article class="video-entry">
+						<div class="video-top">
+							<img src="assets/video door.png" alt="Filmstrip showing a door moving">
+							<div class="video-caption"><span>Door Moved</span><time>00:12:15:89</time></div>
+						</div>
+						<div class="video-details"><div><span>Value:</span><strong>$5</strong></div><div><span>Tier Bonus:</span><strong>$2</strong></div><div><span>Unique</span></div></div>
+						<img class="seal-stamp" src="assets/seal.png" alt="">
+					</article>
+				</div>
+			</div>
+			<span class="page-footer-number">19</span>
+		</article>
+		<article class="page-data" data-page="20">
+			<div class="page-copy photo-page photo-page-continuation">
+				<div class="video-gallery video-gallery-continuation" aria-label="More video grids">
+					<div class="video-entry video-entry-empty" aria-label="Empty video grid"></div>
+					<div class="video-entry video-entry-empty" aria-label="Empty video grid"></div>
+					<div class="video-entry video-entry-empty" aria-label="Empty video grid"></div>
+				</div>
+			</div>
+			<span class="page-footer-number">20</span>
+		</article>
+		<article class="page-data" data-page="21">
+			<div class="page-copy photo-page">
+				<div class="photo-heading">
+					<h2>Media - Sounds</h2>
+					<div class="photo-count"><svg class="trash-icon" aria-hidden="true" viewBox="0 0 24 24"><path fill="#fff" d="M9 3h6l1 2h5v2H3V5h5l1-2zm-3 6h12l-1 12H7L6 9zm4 2v8h1v-8h-1zm3 0v8h1v-8h-1z"/></svg> 3/3</div>
+				</div>
+				<div class="sound-gallery" aria-label="Sound evidence">
+					<article class="sound-entry">
+						<div class="sound-visual">
+							<div class="sound-device">
+								<img class="sound-recorder" src="assets/SoundRecorder.webp" alt="Sound recorder">
+								<button class="sound-play" type="button" aria-label="Play Paranormal Talking"><span aria-hidden="true">▶</span></button>
+							</div>
+							<div class="sound-track">
+								<h3>Paranormal Talking</h3>
+								<div class="sound-wave-wrap">
+									<img class="sound-wave" src="assets/audio talking.png" alt="Audio waveform">
+									<span class="sound-playhead" aria-hidden="true"></span>
+								</div>
+							</div>
+						</div>
+						<div class="sound-details"><div><span>Value:</span><strong>$5</strong></div><div><span>Tier Bonus:</span><strong>$2</strong></div><div><span>Unique</span></div></div>
+						<img class="seal-stamp" src="assets/seal.png" alt="">
+						<audio class="sound-audio" preload="metadata" src="assets/audio/talking.wav"></audio>
+					</article>
+				</div>
+				<div class="sound-gallery sound-gallery-empty" aria-label="More audio grids">
+					<div class="sound-entry sound-entry-empty" aria-label="Empty audio grid"></div>
+					<div class="sound-entry sound-entry-empty" aria-label="Empty audio grid"></div>
+				</div>
+			</div>
+			<span class="page-footer-number">21</span>
+		</article>
+		<article class="page-data" data-page="22">
+			<div class="page-copy tips-page">
+				<h2>GHD Investigation Tips:</h2>
+				<ol>
+					<li>Check the board for available contracts.</li>
+					<li>Always arrive prepared.</li>
+					<li>Gather Evidence efficiently and quickly.</li>
+					<li>Document everything: photos, videos, sounds.</li>
+					<li>If you’re in a team, communication is key.</li>
+					<li>If the lights go out, find the fuse box.</li>
+					<li>When in danger, hide quickly and calmly.</li>
+				</ol>
+				<p class="tip-remember">Remember: The Paranormal are dangerous and volatile... Always proceed with caution!</p>
+				<p class="tip-disclaimer">Disclaimer: Ghost Huntin’ Distribution is not responsible for any damage to equipment, physical or mental wellbeing during the course of an Investigation.</p>
+			<p class="tip-signoff">Happy Huntin’!</p>
+			</div>
+			<span class="page-footer-number">22</span>
+		</article>
+		<article class="page-data" data-page="23">
+			<div class="page-copy evidence-list-page">
+				<div class="evidence-title-row"><h2>Evidence</h2><button class="reset-evidence-filters" type="button" aria-label="Reset evidence and ghost selections"><span aria-hidden="true">↻</span> Reset Filters</button></div>
+				<div class="evidence-options">
+					<button class="evidence-option" type="button" data-evidence="EMF Level 5"><span class="evidence-box"></span><span><strong>EMF Level 5</strong><small>Get a level 5 reading on the EMF Reader.</small></span></button>
+					<button class="evidence-option" type="button" data-evidence="D.O.T.S. Projector"><span class="evidence-box"></span><span><strong>D.O.T.S. Projector</strong><small>Witness a ghostly disturbance within D.O.T.S. lights.</small></span></button>
+					<button class="evidence-option" type="button" data-evidence="Ultraviolet"><span class="evidence-box"></span><span><strong>Ultraviolet</strong><small>Uncover fingerprints, handprints, or footprints with the UV Light.</small></span></button>
+					<button class="evidence-option" type="button" data-evidence="Freezing Temperatures"><span class="evidence-box"></span><span><strong>Freezing Temperatures</strong><small>Get a reading below 0°C / 32°F on a Thermometer.</small></span></button>
+					<button class="evidence-option" type="button" data-evidence="Ghost Orb"><span class="evidence-box"></span><span><strong>Ghost Orb</strong><small>See floating orbs on video through a Video Camera, Video Feed, or Head Gear.</small></span></button>
+					<button class="evidence-option" type="button" data-evidence="Ghost Writing"><span class="evidence-box"></span><span><strong>Ghost Writing</strong><small>Have a ghost write in a Ghost Writing Book that has been placed down.</small></span></button>
+					<button class="evidence-option" type="button" data-evidence="Spirit Box"><span class="evidence-box"></span><span><strong>Spirit Box</strong><small>Hear a reply on a Spirit Box after asking the ghost a question.</small></span></button>
+				</div>
+				<div class="evidence-settings">
+					<div class="display-toggles">
+						<label class="evidence-setting-toggle"><input type="checkbox" id="show-evidence-icons"><span class="evidence-box" aria-hidden="true"></span><span>Last Evidence Icon</span></label>
+						<label class="evidence-setting-toggle"><input type="checkbox" id="show-ghost-speed"><span class="evidence-box" aria-hidden="true"></span><span>Ghost Speed</span></label>
+						<label class="evidence-setting-toggle"><input type="checkbox" id="show-sanity-level"><span class="evidence-box" aria-hidden="true"></span><span>Sanity Level</span></label>
+					</div>
+					<aside class="display-legends" aria-label="Ghost speed and sanity icon legend">
+						<section class="display-legend speed-display-legend">
+							<h3>Speed &amp; LoS</h3>
+							<p><img src="assets/SpeedRed.png" alt=""> Faster than 1.7 m/s</p>
+							<p><img src="assets/SpeedYellow.png" alt=""> Varies below, at, and above 1.7 m/s</p>
+							<p><img src="assets/SpeedGreen.png" alt=""> Slower than 1.7 m/s</p>
+							<p><span class="legend-no-icon">No icon</span> ghosts speed is 1.7 m/s</p>
+							<p><img src="assets/LoS.png" alt=""> Builds speed through LoS</p>
+						</section>
+						<section class="display-legend sanity-display-legend">
+							<h3>Sanity</h3>
+							<p><img src="assets/SanityRed.png" alt=""> Can hunt above 50%</p>
+							<p><img src="assets/SanityYellow.png" alt=""> Can hunt above and below 50%</p>
+							<p><img src="assets/SanityGreen.png" alt=""> Can only hunt below 50%</p>
+							<p><span class="legend-no-icon">No icon</span> always hunts below 50%</p>
+						</section>
+					</aside>
+				</div>
+			</div>
+			<span class="page-footer-number">23</span>
+		</article>
+		<article class="page-data" data-page="24">
+			<div class="page-copy ghost-page">
+				<div class="ghost-heading">
+					<h2>Ghost Types</h2>
+					<input class="ghost-search" type="search" placeholder="Search..." aria-label="Search ghost types">
+				</div>
+				<div class="ghost-list">
+					<button class="ghost-name" type="button" data-ghost="Aswang" data-description="Rumored to gorge itself on blood and corpses, the Aswang is feral yet capable of blending into urban environments." data-strength="When they spot their target, Aswangs become faster in pursuit." data-weakness="Aswangs prefer chasing over searching." data-ability="Can end a hunt when it reaches a player in an official hiding spot" data-mechanics="Next hunt can go directly to that hiding spot" data-research-abilities="[]" data-research-behaviors="[]" data-field-tells="[&quot;Will immediately end a hunt if the ghost enters an official hiding spot that a detected player is currently in&quot;,&quot;If a hunt ends when the ghost enters the same official hiding spot as a player, the ghost will walk toward that player&#x27;s current location at the start of the following hunt, even during the grace period&quot;,&quot;Reaches max LOS speed in 8.667s instead of the standard 13s&quot;]">Aswang</button><button class="ghost-name" type="button" data-ghost="Banshee" data-description="The singing siren, known for attracting its victims through song. It has been known to single out its prey before making a killing blow." data-strength="Banshees will weaken their target before striking." data-weakness="Banshees can sometimes be heard screaming with a parabolic microphone." data-ability="Unique parabolic microphone scream" data-mechanics="More likely to sing Can make long roams toward its target" data-research-abilities="[&quot;66% chance to stalk/roam to its target (if inside) without leaving EMF (cannot stalk between floors except for single room basements)&quot;]" data-research-behaviors="[&quot;Prefers singing ghost events&quot;,&quot;Will attempt to roam toward their target while in DOTS state&quot;]" data-field-tells="[&quot;Can only be female, ghost model and ghost name will reflect this&quot;,&quot;33% chance to give 1 of 20 unique screams through the parabolic microphone / sound recorder.&quot;,&quot;Hunts based on target&#x27;s sanity instead of average sanity&quot;,&quot;Will only pursue its target during a hunt (if the target is inside)&quot;,&quot;Target loses 15% sanity if they touch the ghost during a singing ghost event (standard drain is 10%)&quot;]">Banshee</button><button class="ghost-name" type="button" data-ghost="Dayan" data-description="The Dayan is born from the soul of someone who suffered immense cruelty in life. Now, in death, she is hyper-vigilant of anyone who &#x27;dances&#x27; too close." data-strength="The Dayan gains strength to protect herself if people &#x27;dance&#x27; too close." data-weakness="The Dayan loses strength if people close to her stand still." data-ability="Speed changes within 10m" data-mechanics="Can only be female" data-research-abilities="[]" data-research-behaviors="[]" data-field-tells="[&quot;Can only be female, ghost model and ghost name will reflect this&quot;,&quot;Hunt speed and sanity are determined by player movement near the ghost&quot;]">Dayan</button>
+					<button class="ghost-name" type="button" data-ghost="Deildegast" data-description="Having tampered with other peoples&#x27; property in life, in death the Deildegast is doomed to fixate on anything misplaced." data-strength="At the beginning of an investigation, the Deildegast has an upper hand." data-weakness="Deildegasts can be slowed down, by both the living and the dead." data-ability="Can become as slow as 0.4 m/s" data-mechanics="Speed resets after a hunt or Crucifix" data-research-abilities="[]" data-research-behaviors="[&quot;Base speed returns to 3.0m/s after each hunt attempt, can reach a minimum speed of 0.4m/s if 26+ items are moved&quot;]" data-field-tells="[&quot;Speed decreases by 0.1 m/s for each unique non-equipment item picked up or interacted with by players (alive or dead) since the end of the last hunt or hunt attempt&quot;]">Deildegast</button><button class="ghost-name" type="button" data-ghost="Demon" data-description="A Demon is one of the worst ghosts you can encounter. It has been known to attack without reason." data-strength="Demons will initiate hunts more often than other ghosts." data-weakness="Demons fear the Crucifix and will be less aggressive near one." data-ability="Short hunt cooldown" data-mechanics="Incense prevention lasts 60 seconds Extended Crucifix range" data-research-abilities="[&quot;Can hunt at any sanity&quot;]" data-research-behaviors="[&quot;Crucifix range is increased by 50% per tier (4.5m, 6m, 7.5m respectively)&quot;]" data-field-tells="[&quot;Can hunt 60s after being smudged instead of the standard 90s&quot;,&quot;Can hunt 20s after the previous hunt has ended or ghost has used a crucifix instead of the standard 25s&quot;]">Demon</button><button class="ghost-name" type="button" data-ghost="Deogen" data-description="Sometimes surrounded by an endless fog, Deogen have been eluding ghost hunters for years. These ghosts have been reported to find even the most hidden prey, before stalking them into exhaustion." data-strength="Deogens constantly sense the living. You can run but you can&#x27;t hide." data-weakness="Deogens require a lot of energy to form and will move very slowly when approaching its victim." data-ability="Extremely slow near a player" data-mechanics="Unique heavy breathing Spirit Box response No line-of-sight acceleration" data-research-abilities="[]" data-research-behaviors="[&quot;Always has LOS of the player during hunts, meaning you cannot hide from a Deogen&quot;]" data-field-tells="[&quot;33% chance to give heavy breathing through spirit box when within 1m of the ghost&quot;,&quot;Very fast hunt speed, but will slow down as it nears the targeted player&quot;,&quot;Is more visible during hunts&quot;]">Deogen</button>
+					<button class="ghost-name" type="button" data-ghost="Gallu" data-description="Another form of demon, the Gallu is a reminder that death comes for us all. Using protective equipment provokes the ghost until it&#x27;s no longer effective." data-strength="Using protective equipment pushes the ghost to become enraged, weakening equipment effects." data-weakness="Being enraged exhausts the Gallu, making protective equipment more effective." data-ability="Enraged is faster" data-mechanics="Weakened is slower Cannot step in salt while enraged" data-research-abilities="[]" data-research-behaviors="[]" data-field-tells="[&quot;Cycles through 3 states that change speed and other behaviors [Normal &gt; Enraged &gt; Weakened &gt; ...]&quot;,&quot;Can hunt directly on top of a Tier 1 crucifix placed on the floor when enraged&quot;,&quot;Only ghost that can take more than 4 steps immediately after stepping in salt&quot;]">Gallu</button><button class="ghost-name" type="button" data-ghost="Goryo" data-description="When a Goryo passes through a DOTS projector, using a video camera is the only way to see it." data-strength="A Goryo will usually only show itself on camera if there are no people nearby." data-weakness="They are rarely seen far from their place of death." data-ability="Cannot normally change favorite room" data-mechanics="Less likely to roam" data-research-abilities="[]" data-research-behaviors="[&quot;Cannot change favorite rooms&quot;,&quot;Less likely to roam and cannot long roam, keeping it within its room more often&quot;,&quot;Will enter DOTS state more frequently than other ghosts&quot;]" data-field-tells="[&quot;DOTS only appear on video camera and will not show if a player is in the same room (DOTS state can start outside of room and enter a player&#x27;s room)&quot;]">Goryo</button><button class="ghost-name" type="button" data-ghost="Hantu" data-description="A Hantu is a rare ghost that thrives in the coldest climates. The cold seems to make them more aggressive and empowered." data-strength="Lower temperatures allow the Hantu to move at faster speeds." data-weakness="Hantus move slower in warmer areas." data-ability="Slower in warm rooms" data-mechanics="No line-of-sight acceleration Freezing breath during hunts when breaker is off Cannot turn the fuse box off" data-research-abilities="[]" data-research-behaviors="[]" data-field-tells="[&quot;Will have visible freezing breath during hunts when the breaker is off/broken&quot;,&quot;Cannot turn on the breaker&quot;,&quot;More likely to turn off the breaker&quot;,&quot;Is faster in colder rooms during hunts&quot;]">Hantu</button>
+					<button class="ghost-name" type="button" data-ghost="Jinn" data-description="A Jinn is a territorial ghost that will attack when threatened. It has also been known to be able to travel at significant speed." data-strength="A Jinn will travel at a faster speed if its victim is far away." data-weakness="Turning off the location&#x27;s power source will prevent the Jinn from using its ability." data-ability="Can reach 2.5 m/s under specific breaker and line-of-sight conditions" data-mechanics="" data-research-abilities="[&quot;With the breaker on, can drop a nearby (within 3m or in the same room) player’s sanity by 25%, with EMF 2 or EMF 5 at the breaker.&quot;]" data-research-behaviors="[&quot;The Jinn cannot directly turn off the breaker&quot;]" data-field-tells="[&quot;With the breaker on, the Jinn will speed up during a hunt if a player is in LOS and further than 3m away&quot;]">Jinn</button><button class="ghost-name" type="button" data-ghost="Kormos" data-description="Translating to the one who &#x27;does not see&#x27;, the Kormos is blind but uses its heightened hearing to hunt down victims." data-strength="Kormos have incredibly strong hearing." data-weakness="Kormos are nearly blind." data-ability="Tracks footsteps at different ranges" data-mechanics="Faster while travelling to a sound waypoint Cannot perform mist or ghost chase events" data-research-abilities="[]" data-research-behaviors="[&quot;LOS speed-up while travelling to the player&#x27;s last detected location within 5m (detection based on movement)&quot;,&quot;Will not do \&quot;Ghost Mist\&quot; nor \&quot;Chasing\&quot; ghost events&quot;]" data-field-tells="[&quot;Cannot see the player unless they are moving within 5m of the ghost&quot;,&quot;Has additional detection ranges during hunts based on player movement (normal detection for voice and electronics)&quot;]">Kormos</button><button class="ghost-name" type="button" data-ghost="Mare" data-description="A Mare is the source of all nightmares, making it most powerful in the dark." data-strength="A Mare will have an increased chance to attack in the dark." data-weakness="Turning the lights on around the Mare will lower its chance to attack." data-ability="Higher chance of light-shattering events" data-mechanics="Hunt threshold is higher when its room is dark Can quickly turn off a nearby light" data-research-abilities="[&quot;Has a chance to immediately turn off a light switch (or lamp) that a player has turned on within 4m of the ghost&quot;,&quot;Can use its ability during events, making it the only ghost that can interact with a switch during an event&quot;]" data-research-behaviors="[&quot;More likely to long roam when lights are on in its current room&quot;,&quot;Prefers turning off lights and light bursting events&quot;,&quot;Cannot turn on lights (including TVs and computers, excluding motion activated lights)&quot;]" data-field-tells="[&quot;Won&#x27;t hunt until 40% average sanity when light switch in its current room is in the on position (regardless of breaker state), 60% average sanity if light switch is in the off position or if the lights are broken (regardless of light switch state)&quot;,&quot;Only ghost that cannot flicker the lights with EMF 2 at the switch&quot;]">Mare</button>
+					<button class="ghost-name" type="button" data-ghost="Moroi" data-description="Moroi have risen from the grave to drain energy from the living. They have been known to place curses on their victims, curable only by antidotes or moving very far away." data-strength="The weaker their victims, the stronger the Moroi becomes." data-weakness="Moroi suffer from hyperosmia, weakening them for longer periods." data-ability="Gets faster as average sanity drops" data-mechanics="Can reach 2.25 m/s Incense blinds it for 7 seconds" data-research-abilities="[]" data-research-behaviors="[]" data-field-tells="[&quot;Places a curse on player when the player hears: (1) any response on the spirit box, (2) a paranormal sound on the parabolic microphone, or (3) any recordable sound on the sound recorder (must be recorded). This causes sanity to passively drain twice as fast...&quot;,&quot;Incense blindness duration during hunts is increased from 5s to 7s&quot;]">Moroi</button><button class="ghost-name" type="button" data-ghost="Myling" data-description="A Myling is a very vocal and active ghost. They are rumoured to be quiet when hunting their prey." data-strength="A Myling is known to be quieter when hunting." data-weakness="Mylings make more frequent paranormal sounds." data-ability="Hunt sounds can only be heard from closer range" data-mechanics="" data-research-abilities="[]" data-research-behaviors="[]" data-field-tells="[&quot;Footsteps and vocals cannot be heard more than 12m away during hunts (normal is 20m)&quot;,&quot;Makes sounds through the parabolic microphone / sound recorder more frequently than other ghosts&quot;]">Myling</button><button class="ghost-name" type="button" data-ghost="Obake" data-description="Obake are terrifying shape-shifters, capable of taking on many forms. They have been seen taking on humanoid shapes to attract their prey." data-strength="When interacting with the environment, an Obake will rarely leave a trace." data-weakness="Sometimes this ghost will shapeshift, leaving behind unique evidence." data-ability="Lower chance of leaving UV prints" data-mechanics="Can shapeshift during hunts" data-research-abilities="[&quot;Can make fingerprints disappear twice as fast&quot;]" data-research-behaviors="[]" data-field-tells="[&quot;Special 6 fingered fingerprints ( Open &#x27;Guides&#x27; tab )&quot;,&quot;Will change models for a single blink during hunts at least once per standard length hunt ( See deeper explanation )&quot;,&quot;Has a 25% chance to not leave ultraviolet evidence (including footprints)&quot;,&quot;25% chance to miss a footstep during events&quot;]">Obake</button>
+					<button class="ghost-name" type="button" data-ghost="Obambo" data-description="The Obambo is the ghost of someone never properly laid to rest. Fickle and defensive, it flickers between states of calm and aggression." data-strength="While aggressive, the Obambo is quicker to start hunting." data-weakness="While calm, the Obambo is slower to start hunting and easier to track." data-ability="Calm is slower" data-mechanics="Aggressive is faster Hunt duration is shorter while aggressive" data-research-abilities="[]" data-research-behaviors="[]" data-field-tells="[&quot;Will switch between a &#x27;calm&#x27; state and &#x27;aggressive&#x27; state every 2 minutes (timer starts halfway through &#x27;calm&#x27; state upon opening front door)&quot;,&quot;Hunt duration is decreased by 20% when started in an aggressive state&quot;]">Obambo</button><button class="ghost-name" type="button" data-ghost="Oni" data-description="Onis love to scare their victims as much as possible before attacking. They are often seen in their physical form, guarding their place of death." data-strength="Oni are more active whilst people are nearby and will drain their sanity faster when manifesting." data-weakness="Oni disappear less often while hunting their prey." data-ability="More likely to perform chase events" data-mechanics="More visible during hunts Ghost events drain more sanity on collision" data-research-abilities="[]" data-research-behaviors="[&quot;More active around multiple people&quot;,&quot;More likely to appear as full ghost model during events&quot;]" data-field-tells="[&quot;Drains 20% sanity during events (instead of the standard 10%)&quot;,&quot;Will not do \&quot;Ghost Mist\&quot; event&quot;,&quot;Blinks more frequently during hunts, making them more visible&quot;]">Oni</button><button class="ghost-name" type="button" data-ghost="Onryo" data-description="The Onryo is often referred to as ‘The Wrathful Spirit’. It steals souls from dying victims&#x27; bodies to seek revenge. This ghost has been known to fear any form of fire, and will do anything to be far from it." data-strength="Extinguishing a flame can cause an Onryo to attack." data-weakness="When threatened, this ghost will be less likely to hunt." data-ability="More likely to blow out flames with dead players" data-mechanics="Cannot normally light fire sources" data-research-abilities="[]" data-research-behaviors="[&quot;Flames act like crucifixes, will blow out a flame if it tries to hunt (within 4m). Ghost prioritizes flames over crucifixes when preventing hunts&quot;,&quot;More likely to extinguish a flame, the more players that are dead&quot;]" data-field-tells="[&quot;Will attempt to hunt at any sanity after extinguishing 3+ flames since its last ability hunt attempt&quot;,&quot;Only ghost that can extinguish the same firelight twice within 20s&quot;,&quot;Cannot light fire sources&quot;]">Onryo</button>
+					<button class="ghost-name" type="button" data-ghost="Phantom" data-description="A Phantom is a ghost that can possess the living, inducing fear into those around it. They are most commonly summoned from Ouija Boards." data-strength="Looking at a Phantom will drop your sanity considerably faster." data-weakness="Taking a photo of the Phantom will make it temporarily disappear." data-ability="Drains sanity near players" data-mechanics="Can travel toward a randomly targeted player" data-research-abilities="[&quot;Can roam toward a random player, leaving EMF 2 at the location where it wanders to (at head height)&quot;]" data-research-behaviors="[]" data-field-tells="[&quot;Will not appear in \&quot;Ghost\&quot; photos or \&quot;Ghost\&quot; videos (will still appear in \&quot;Translucent Ghost\&quot;, \&quot;Shadow Ghost\&quot;, \&quot;DOTS Ghost\&quot;, and \&quot;Hunting Ghost\&quot; videos)&quot;,&quot;Taking a photo or video of the ghost will cause the ghost to disappear (including DOTS state)&quot;,&quot;Less visible during hunts&quot;,&quot;Player will lose 0.5% sanity /s while in heartbeat range of the ghost during hunts and events&quot;]">Phantom</button><button class="ghost-name" type="button" data-ghost="Poltergeist" data-description="One of the most famous ghosts, the Poltergeist. Known to manipulate objects around it to spread fear into its victims." data-strength="Poltergeists can throw multiple objects at once, and with great force." data-weakness="With nothing to throw, Poltergeists become powerless." data-ability="Throws objects frequently during hunts" data-mechanics="Can throw objects farther More likely to throw props" data-research-abilities="[&quot;Poltergeist Explosion: will throw multiple objects at the same time, decreasing nearby player sanity by 2% per item thrown. There are 4 types of poltergeist throws ( See examples )&quot;,&quot;Only ghost that can throw an item while the ghost is in a lit room&quot;]" data-research-behaviors="[&quot;Has a higher chance to throw &amp; interact with objects&quot;,&quot;Can throw objects faster and further&quot;,&quot;Can only interact with objects by throwing them. Can still touch doors, toggle lights, and toggle the breaker (cannot throw the writing book)&quot;]" data-field-tells="[&quot;During hunts, Poltergeists will throw an item every 0.5s with an increased force&quot;]">Poltergeist</button><button class="ghost-name" type="button" data-ghost="Raiju" data-description="A Raiju is a demon that thrives on electrical current. While generally calm, they can become agitated when overwhelmed with power." data-strength="A Raiju can siphon power from nearby electrical devices, making it move faster." data-weakness="Raiju are constantly disrupting electronic equipment when attacking, making it easier to track." data-ability="Electronic interference reaches farther" data-mechanics="Line-of-sight speed boost can build in background" data-research-abilities="[]" data-research-behaviors="[]" data-field-tells="[&quot;During events and hunts, causes electronic disturbance at a 15m range instead of 10m&quot;,&quot;Increased speed while hunting when active electronics are within 6m, 8m, 10m on S, M, L maps respectively&quot;]">Raiju</button>
+					<button class="ghost-name" type="button" data-ghost="Revenant" data-description="A Revenant is a violent ghost that will attack indiscriminately. Their speed can be deceiving, as they are slow while dormant; however, as soon as they hunt they can move incredibly fast." data-strength="A Revenant will travel at a significantly faster speed when hunting their prey." data-weakness="Hiding from the Revenant will cause it to move very slowly." data-ability="No line-of-sight acceleration" data-mechanics="Returns to slow speed after reaching the detected location" data-research-abilities="[]" data-research-behaviors="[]" data-field-tells="[&quot;During a hunt, a Revenant is slow (1.0m/s) until it detects a player through voice, active electronic equipment, or line of sight. It immediately speeds up to 3.0m/s and stays at that speed until it reaches the last location where it detected a player, then gradually slows back down to 1.0m/s.&quot;]">Revenant</button><button class="ghost-name" type="button" data-ghost="Shade" data-description="A Shade is known to be very shy. There is evidence to suggest that a Shade will stop all paranormal activity if there are people nearby." data-strength="Shades are much harder to find." data-weakness="The ghost will not enter a hunt if there are people nearby." data-ability="Cannot perform successful interactions near a player" data-mechanics="Higher chance of shadow-form events Cannot levitate objects" data-research-abilities="[]" data-research-behaviors="[&quot;Prefers shadow ghost model during events&quot;,&quot;Will not hunt if in the same room as a player&quot;,&quot;Will not do events in the same room as a player (but can start an event outside of the room and teleport to the player)&quot;,&quot;Will not do interactions that result in EMF 2, EMF 3, or EMF 5 while in the same room as the player, including ghost writing, blowing out flames, and voodoo doll interactions (can step just outside of the room and interact with things in the room)&quot;,&quot;Chance for doing ghost events decreases the higher average sanity is above 50% (cannot do ghost events at 100% sanity)&quot;,&quot;Will not blow out firelights while hunting if in the same room as the player (beware of actual or buggy room boundaries)&quot;]" data-field-tells="[&quot;Only ghost that can appear as a shadow ghost model on summoning circle, music box, and monkey paw events&quot;,&quot;More likely to do \&quot;Ghost Mist\&quot; events&quot;,&quot;Cannot perform singing ghost events&quot;,&quot;Cannot do \&quot;raise and throw at player\&quot; item interaction&quot;]">Shade</button><button class="ghost-name" type="button" data-ghost="Spirit" data-description="Spirits are very common ghosts. They are very powerful, but passive, only attacking when they need to. They defend their place of death to the utmost degree, killing anyone that is caught overstaying their welcome." data-strength="No distinctive strength is listed in the journal." data-weakness="A Spirit can be temporarily stopped by burning Incense near them." data-ability="No specific ability recorded." data-mechanics="" data-research-abilities="[]" data-research-behaviors="[]" data-field-tells="[&quot;Will wait 180s after being incensed before attempting to hunt again, instead of the standard 90s&quot;]">Spirit</button>
+					<button class="ghost-name" type="button" data-ghost="Thaye" data-description="Thaye have been known to rapidly age over time, even in the afterlife. From what we&#x27;ve learned, they seem to deteriorate faster while within the presence of the living." data-strength="Upon entering the location, Thaye will become active, defensive and agile." data-weakness="Thaye will weaken over time, making them weaker, slower and less aggressive." data-ability="Gets slower as it ages" data-mechanics="Hunt threshold drops with age Activity drops with age No line-of-sight acceleration" data-research-abilities="[]" data-research-behaviors="[&quot;Ghost will attempt to age every 1-2 minutes. If a player is in the same room when it attempts, it ages; otherwise, it waits 30s and attempts again&quot;,&quot;More active when younger&quot;]" data-field-tells="[&quot;Age response on Ouija board increases as Thaye ages&quot;,&quot;Only ghost that can have an age of 90+ on the Ouija Board&quot;]">Thaye</button><button class="ghost-name" type="button" data-ghost="The Mimic" data-description="The Mimic is an elusive, mysterious, copycat ghost that mirrors traits and behaviours from others, including other ghost types." data-strength="We&#x27;re unsure what this ghost is capable of. Be careful." data-weakness="Several reports have noted ghost orb sightings near mimics." data-ability="Changes mimic target over time" data-mechanics="Always produces Ghost Orbs Does not copy the target ghost&#x27;s evidence" data-research-abilities="[&quot;Mimics a different ghost every 30 - 120 seconds, taking on all behaviors, tells, and abilities of that ghost (excluding evidence), leading to inconsistent behavior&quot;]" data-research-behaviors="[]" data-field-tells="[&quot;Will always show Ghost Orbs as an additional evidence, even on 0 evidence&quot;]">The Mimic</button><button class="ghost-name" type="button" data-ghost="The Twins" data-description="These ghosts have been reported to mimic each other&#x27;s actions. They alternate their attacks to confuse their prey." data-strength="Either Twin can be angered and initiate an attack on their prey." data-weakness="The Twins will often interact with the environment at the same time." data-ability="Hunt speed can be fast or slow" data-mechanics="Fast hunt starts from a long-range interaction location" data-research-abilities="[]" data-research-behaviors="[&quot;Triggering motion sensors, stepping in salt, and spirit box responses only occur at its physical location&quot;]" data-field-tells="[&quot;Can do 2 interactions at the same time, one within its standard radius (2.12m, 4.24m on large maps) and the other within its extended radius (8.48m, 16.97m on large maps)&quot;,&quot;Ghost speed during hunts will be either 1.5m/s or 1.9m/s&quot;]">The Twins</button>
+					<button class="ghost-name" type="button" data-ghost="Wraith" data-description="Wraiths are one of the most dangerous ghosts you will find. It is also the only known ghost that has the ability of flight and has sometimes been known to travel through walls." data-strength="Wraiths almost never touch the ground, meaning it can&#x27;t be tracked by footsteps." data-weakness="Wraiths are afraid of Salt and will actively avoid it." data-ability="Teleport creates EMF 2 or EMF 5" data-mechanics="Can appear to change location suddenly" data-research-abilities="[&quot;Can teleport to a random player, leaving EMF 2 or EMF 5 at the their new location (at foot height). Walks back to their favorite room after teleporting.&quot;]" data-research-behaviors="[]" data-field-tells="[&quot;Will not touch nor interact with salt in any way&quot;,&quot;Will not be slowed down by tier 3 salt during a hunt&quot;]">Wraith</button><button class="ghost-name" type="button" data-ghost="Yokai" data-description="Yokai are common ghosts that are attracted to human voices. They can usually be found haunting family homes." data-strength="Talking near a Yokai will anger it, increasing the chance of an attack." data-weakness="When hunting, a Yokai can only hear voices close to it." data-ability="Limited detection range during hunts" data-mechanics="Reduced electronic and voice detection range" data-research-abilities="[&quot;Talking in the same room as a Yokai can cause it to hunt up to 80% average sanity&quot;]" data-research-behaviors="[&quot;More active when talking near it&quot;]" data-field-tells="[&quot;Voice/electronics detection distance is 2.5m and less during hunts&quot;,&quot;Will start event at 2.5m from music box instead of standard 5m&quot;,&quot;Ends music box event when the head of the ghost is 0.5m away from the music box instead of the standard 1m&quot;]">Yokai</button><button class="ghost-name" type="button" data-ghost="Yurei" data-description="A Yurei is a ghost that has returned to the physical world, usually for the purpose of revenge or hatred." data-strength="Yureis have been known to have a stronger effect on people&#x27;s sanity." data-weakness="Smudging the Yurei&#x27;s place of death will trap it temporarily, reducing how much it wanders." data-ability="Can produce EMF 2 at the door" data-mechanics="Can move the front exit door outside hunts or events Incense can force it back to favorite room" data-research-abilities="[&quot;Can shut a door and drop sanity of nearby players by 15% if a door is in the room&quot;]" data-research-behaviors="[&quot;Incensing the ghost will trap the ghost in its room for the duration of the incense effect (90s)&quot;,&quot;Cannot give DOTS evidence while under the effects of an incense (90s)&quot;]" data-field-tells="[&quot;Only ghost that can close or interact with an exit door outside of a hunt/event&quot;,&quot;Must fully open / shut a door when doing door interactions (outside of a hunt)&quot;]">Yurei</button>
+				</div>
+			</div>
+			<span class="page-footer-number">24</span>
+		</article>
+		<article class="page-data" data-page="25"><div class="page-copy ghost-page remake-ghost-list"><div class="ghost-heading"><h2>Ghost Types</h2></div><div class="ghost-list"><button class="ghost-name" type="button" data-ghost="Aswang"><span class="ghost-label">Aswang</span></button><button class="ghost-name" type="button" data-ghost="Banshee"><span class="ghost-label">Banshee</span></button><button class="ghost-name" type="button" data-ghost="Dayan"><span class="ghost-label">Dayan</span></button><button class="ghost-name" type="button" data-ghost="Deildegast"><span class="ghost-label">Deildegast</span></button><button class="ghost-name" type="button" data-ghost="Demon"><span class="ghost-label">Demon</span></button><button class="ghost-name" type="button" data-ghost="Deogen"><span class="ghost-label">Deogen</span></button><button class="ghost-name" type="button" data-ghost="Gallu"><span class="ghost-label">Gallu</span></button><button class="ghost-name" type="button" data-ghost="Goryo"><span class="ghost-label">Goryo</span></button><button class="ghost-name" type="button" data-ghost="Hantu"><span class="ghost-label">Hantu</span></button><button class="ghost-name" type="button" data-ghost="Jinn"><span class="ghost-label">Jinn</span></button><button class="ghost-name" type="button" data-ghost="Kormos"><span class="ghost-label">Kormos</span></button><button class="ghost-name" type="button" data-ghost="Mare"><span class="ghost-label">Mare</span></button><button class="ghost-name" type="button" data-ghost="Moroi"><span class="ghost-label">Moroi</span></button><button class="ghost-name" type="button" data-ghost="Myling"><span class="ghost-label">Myling</span></button><button class="ghost-name" type="button" data-ghost="Obake"><span class="ghost-label">Obake</span></button><button class="ghost-name" type="button" data-ghost="Obambo"><span class="ghost-label">Obambo</span></button><button class="ghost-name" type="button" data-ghost="Oni"><span class="ghost-label">Oni</span></button><button class="ghost-name" type="button" data-ghost="Onryo"><span class="ghost-label">Onryo</span></button><button class="ghost-name" type="button" data-ghost="Phantom"><span class="ghost-label">Phantom</span></button><button class="ghost-name" type="button" data-ghost="Poltergeist"><span class="ghost-label">Poltergeist</span></button><button class="ghost-name" type="button" data-ghost="Raiju"><span class="ghost-label">Raiju</span></button><button class="ghost-name" type="button" data-ghost="Revenant"><span class="ghost-label">Revenant</span></button><button class="ghost-name" type="button" data-ghost="Shade"><span class="ghost-label">Shade</span></button><button class="ghost-name" type="button" data-ghost="Spirit"><span class="ghost-label">Spirit</span></button><button class="ghost-name" type="button" data-ghost="Thaye"><span class="ghost-label">Thaye</span></button><button class="ghost-name" type="button" data-ghost="The Mimic"><span class="ghost-label">The Mimic</span></button><button class="ghost-name" type="button" data-ghost="The Twins"><span class="ghost-label">The Twins</span></button><button class="ghost-name" type="button" data-ghost="Wraith"><span class="ghost-label">Wraith</span></button><button class="ghost-name" type="button" data-ghost="Yokai"><span class="ghost-label">Yokai</span></button><button class="ghost-name" type="button" data-ghost="Yurei"><span class="ghost-label">Yurei</span></button></div></div><span class="page-footer-number">25</span></article>
+		<article class="page-data" data-page="26"><span class="page-footer-number">26</span></article>
+		<article class="page-data" data-page="27"><div class="page-copy remake-ghost-detail"><h2>Aswang</h2><section class="ghost-info-section"><h3>Description</h3><p>Rumored to gorge itself on blood and corpses, the Aswang is feral yet capable of blending into urban environments.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>When they spot their target, Aswangs become faster in pursuit.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Aswangs prefer chasing over searching.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>D.O.T.S. Projector, Freezing Temperatures, Ghost Writing</p></section></div><span class="page-footer-number">27</span></article>
+		<article class="page-data" data-page="28"><div class="page-copy remake-ghost-detail"><h2>Banshee</h2><section class="ghost-info-section"><h3>Description</h3><p>The singing siren, known for attracting its victims through song. It has been known to single out its prey before making a killing blow.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>Banshees will weaken their target before striking.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Banshees can sometimes be heard screaming with a parabolic microphone.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>D.O.T.S. Projector, Ghost Orb, Ultraviolet</p></section></div><span class="page-footer-number">28</span></article>
+		<article class="page-data" data-page="29"><div class="page-copy remake-ghost-detail"><h2>Dayan</h2><section class="ghost-info-section"><h3>Description</h3><p>The Dayan is born from the soul of someone who suffered immense cruelty in life. Now, in death, she is hyper-vigilant of anyone who 'dances' too close.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>The Dayan gains strength to protect herself if people 'dance' too close.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>The Dayan loses strength if people close to her stand still.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>EMF Level 5, Ghost Orb, Spirit Box</p></section></div><span class="page-footer-number">29</span></article>
+		<article class="page-data" data-page="30"><div class="page-copy remake-ghost-detail"><h2>Deildegast</h2><section class="ghost-info-section"><h3>Description</h3><p>Having tampered with other peoples' property in life, in death the Deildegast is doomed to fixate on anything misplaced.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>At the beginning of an investigation, the Deildegast has an upper hand.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Deildegasts can be slowed down, by both the living and the dead.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>EMF Level 5, Ghost Writing, D.O.T.S. Projector</p></section></div><span class="page-footer-number">30</span></article>
+		<article class="page-data" data-page="31"><div class="page-copy remake-ghost-detail"><h2>Demon</h2><section class="ghost-info-section"><h3>Description</h3><p>A Demon is one of the worst ghosts you can encounter. It has been known to attack without reason.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>Demons will initiate hunts more often than other ghosts.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Demons fear the Crucifix and will be less aggressive near one.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>Freezing Temperatures, Ultraviolet, Ghost Writing</p></section></div><span class="page-footer-number">31</span></article>
+		<article class="page-data" data-page="32"><div class="page-copy remake-ghost-detail"><h2>Deogen</h2><section class="ghost-info-section"><h3>Description</h3><p>Sometimes surrounded by an endless fog, Deogen have been eluding ghost hunters for years. These ghosts have been reported to find even the most hidden prey, before stalking them into exhaustion.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>Deogens constantly sense the living. You can run but you can't hide.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Deogens require a lot of energy to form and will move very slowly when approaching its victim.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>D.O.T.S. Projector, Ghost Writing, Spirit Box</p></section></div><span class="page-footer-number">32</span></article>
+		<article class="page-data" data-page="33"><div class="page-copy remake-ghost-detail"><h2>Gallu</h2><section class="ghost-info-section"><h3>Description</h3><p>Another form of demon, the Gallu is a reminder that death comes for us all. Using protective equipment provokes the ghost until it's no longer effective.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>Using protective equipment pushes the ghost to become enraged, weakening equipment effects.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Being enraged exhausts the Gallu, making protective equipment more effective.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>EMF Level 5, Ultraviolet, Spirit Box</p></section></div><span class="page-footer-number">33</span></article>
+		<article class="page-data" data-page="34"><div class="page-copy remake-ghost-detail"><h2>Goryo</h2><section class="ghost-info-section"><h3>Description</h3><p>When a Goryo passes through a DOTS projector, using a video camera is the only way to see it.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>A Goryo will usually only show itself on camera if there are no people nearby.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>They are rarely seen far from their place of death.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>D.O.T.S. Projector, Ultraviolet, EMF Level 5</p></section></div><span class="page-footer-number">34</span></article>
+		<article class="page-data" data-page="35"><div class="page-copy remake-ghost-detail"><h2>Hantu</h2><section class="ghost-info-section"><h3>Description</h3><p>A Hantu is a rare ghost that thrives in the coldest climates. The cold seems to make them more aggressive and empowered.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>Lower temperatures allow the Hantu to move at faster speeds.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Hantus move slower in warmer areas.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>Ultraviolet, Ghost Orb, Freezing Temperatures</p></section></div><span class="page-footer-number">35</span></article>
+		<article class="page-data" data-page="36"><div class="page-copy remake-ghost-detail"><h2>Jinn</h2><section class="ghost-info-section"><h3>Description</h3><p>A Jinn is a territorial ghost that will attack when threatened. It has also been known to be able to travel at significant speed.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>A Jinn will travel at a faster speed if its victim is far away.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Turning off the location's power source will prevent the Jinn from using its ability.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>EMF Level 5, Ultraviolet, Freezing Temperatures</p></section></div><span class="page-footer-number">36</span></article>
+		<article class="page-data" data-page="37"><div class="page-copy remake-ghost-detail"><h2>Kormos</h2><section class="ghost-info-section"><h3>Description</h3><p>Translating to the one who 'does not see', the Kormos is blind but uses its heightened hearing to hunt down victims.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>Kormos have incredibly strong hearing.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Kormos are nearly blind.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>Ghost Orb, Spirit Box, Ultraviolet</p></section></div><span class="page-footer-number">37</span></article>
+		<article class="page-data" data-page="38"><div class="page-copy remake-ghost-detail"><h2>Mare</h2><section class="ghost-info-section"><h3>Description</h3><p>A Mare is the source of all nightmares, making it most powerful in the dark.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>A Mare will have an increased chance to attack in the dark.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Turning the lights on around the Mare will lower its chance to attack.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>Spirit Box, Ghost Orb, Ghost Writing</p></section></div><span class="page-footer-number">38</span></article>
+		<article class="page-data" data-page="39"><div class="page-copy remake-ghost-detail"><h2>Moroi</h2><section class="ghost-info-section"><h3>Description</h3><p>Moroi have risen from the grave to drain energy from the living. They have been known to place curses on their victims, curable only by antidotes or moving very far away.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>The weaker their victims, the stronger the Moroi becomes.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Moroi suffer from hyperosmia, weakening them for longer periods.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>Spirit Box, Ghost Writing, Freezing Temperatures</p></section></div><span class="page-footer-number">39</span></article>
+		<article class="page-data" data-page="40"><div class="page-copy remake-ghost-detail"><h2>Myling</h2><section class="ghost-info-section"><h3>Description</h3><p>A Myling is a very vocal and active ghost. They are rumoured to be quiet when hunting their prey.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>A Myling is known to be quieter when hunting.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Mylings make more frequent paranormal sounds.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>EMF Level 5, Ultraviolet, Ghost Writing</p></section></div><span class="page-footer-number">40</span></article>
+		<article class="page-data" data-page="41"><div class="page-copy remake-ghost-detail"><h2>Obake</h2><section class="ghost-info-section"><h3>Description</h3><p>Obake are terrifying shape-shifters, capable of taking on many forms. They have been seen taking on humanoid shapes to attract their prey.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>When interacting with the environment, an Obake will rarely leave a trace.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Sometimes this ghost will shapeshift, leaving behind unique evidence.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>EMF Level 5, Ultraviolet, Ghost Orb</p></section></div><span class="page-footer-number">41</span></article>
+		<article class="page-data" data-page="42"><div class="page-copy remake-ghost-detail"><h2>Obambo</h2><section class="ghost-info-section"><h3>Description</h3><p>The Obambo is the ghost of someone never properly laid to rest. Fickle and defensive, it flickers between states of calm and aggression.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>While aggressive, the Obambo is quicker to start hunting.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>While calm, the Obambo is slower to start hunting and easier to track.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>Ghost Writing, Ultraviolet, D.O.T.S. Projector</p></section></div><span class="page-footer-number">42</span></article>
+		<article class="page-data" data-page="43"><div class="page-copy remake-ghost-detail"><h2>Oni</h2><section class="ghost-info-section"><h3>Description</h3><p>Onis love to scare their victims as much as possible before attacking. They are often seen in their physical form, guarding their place of death.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>Oni are more active whilst people are nearby and will drain their sanity faster when manifesting.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Oni disappear less often while hunting their prey.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>EMF Level 5, Freezing Temperatures, D.O.T.S. Projector</p></section></div><span class="page-footer-number">43</span></article>
+		<article class="page-data" data-page="44"><div class="page-copy remake-ghost-detail"><h2>Onryo</h2><section class="ghost-info-section"><h3>Description</h3><p>The Onryo is often referred to as ‘The Wrathful Spirit’. It steals souls from dying victims' bodies to seek revenge. This ghost has been known to fear any form of fire, and will do anything to be far from it.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>Extinguishing a flame can cause an Onryo to attack.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>When threatened, this ghost will be less likely to hunt.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>Spirit Box, Ghost Orb, Freezing Temperatures</p></section></div><span class="page-footer-number">44</span></article>
+		<article class="page-data" data-page="45"><div class="page-copy remake-ghost-detail"><h2>Phantom</h2><section class="ghost-info-section"><h3>Description</h3><p>A Phantom is a ghost that can possess the living, inducing fear into those around it. They are most commonly summoned from Ouija Boards.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>Looking at a Phantom will drop your sanity considerably faster.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Taking a photo of the Phantom will make it temporarily disappear.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>D.O.T.S. Projector, Spirit Box, Ultraviolet</p></section></div><span class="page-footer-number">45</span></article>
+		<article class="page-data" data-page="46"><div class="page-copy remake-ghost-detail"><h2>Poltergeist</h2><section class="ghost-info-section"><h3>Description</h3><p>One of the most famous ghosts, the Poltergeist. Known to manipulate objects around it to spread fear into its victims.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>Poltergeists can throw multiple objects at once, and with great force.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>With nothing to throw, Poltergeists become powerless.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>Spirit Box, Ultraviolet, Ghost Writing</p></section></div><span class="page-footer-number">46</span></article>
+		<article class="page-data" data-page="47"><div class="page-copy remake-ghost-detail"><h2>Raiju</h2><section class="ghost-info-section"><h3>Description</h3><p>A Raiju is a demon that thrives on electrical current. While generally calm, they can become agitated when overwhelmed with power.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>A Raiju can siphon power from nearby electrical devices, making it move faster.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Raiju are constantly disrupting electronic equipment when attacking, making it easier to track.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>EMF Level 5, Ghost Orb, D.O.T.S. Projector</p></section></div><span class="page-footer-number">47</span></article>
+		<article class="page-data" data-page="48"><div class="page-copy remake-ghost-detail"><h2>Revenant</h2><section class="ghost-info-section"><h3>Description</h3><p>A Revenant is a violent ghost that will attack indiscriminately. Their speed can be deceiving, as they are slow while dormant; however, as soon as they hunt they can move incredibly fast.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>A Revenant will travel at a significantly faster speed when hunting their prey.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Hiding from the Revenant will cause it to move very slowly.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>Ghost Orb, Ghost Writing, Freezing Temperatures</p></section></div><span class="page-footer-number">48</span></article>
+		<article class="page-data" data-page="49"><div class="page-copy remake-ghost-detail"><h2>Shade</h2><section class="ghost-info-section"><h3>Description</h3><p>A Shade is known to be very shy. There is evidence to suggest that a Shade will stop all paranormal activity if there are people nearby.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>Shades are much harder to find.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>The ghost will not enter a hunt if there are people nearby.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>EMF Level 5, Ghost Writing, Freezing Temperatures</p></section></div><span class="page-footer-number">49</span></article>
+		<article class="page-data" data-page="50"><div class="page-copy remake-ghost-detail"><h2>Spirit</h2><section class="ghost-info-section"><h3>Description</h3><p>Spirits are very common ghosts. They are very powerful, but passive, only attacking when they need to. They defend their place of death to the utmost degree, killing anyone that is caught overstaying their welcome.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>No distinctive strength is listed in the journal.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>A Spirit can be temporarily stopped by burning Incense near them.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>EMF Level 5, Spirit Box, Ghost Writing</p></section></div><span class="page-footer-number">50</span></article>
+		<article class="page-data" data-page="51"><div class="page-copy remake-ghost-detail"><h2>Thaye</h2><section class="ghost-info-section"><h3>Description</h3><p>Thaye have been known to rapidly age over time, even in the afterlife. From what we've learned, they seem to deteriorate faster while within the presence of the living.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>Upon entering the location, Thaye will become active, defensive and agile.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Thaye will weaken over time, making them weaker, slower and less aggressive.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>Ghost Orb, Ghost Writing, D.O.T.S. Projector</p></section></div><span class="page-footer-number">51</span></article>
+		<article class="page-data" data-page="52"><div class="page-copy remake-ghost-detail"><h2>The Mimic</h2><section class="ghost-info-section"><h3>Description</h3><p>The Mimic is an elusive, mysterious, copycat ghost that mirrors traits and behaviours from others, including other ghost types.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>We're unsure what this ghost is capable of. Be careful.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Several reports have noted ghost orb sightings near mimics.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>Spirit Box, Ultraviolet, Freezing Temperatures</p></section></div><span class="page-footer-number">52</span></article>
+		<article class="page-data" data-page="53"><div class="page-copy remake-ghost-detail"><h2>The Twins</h2><section class="ghost-info-section"><h3>Description</h3><p>These ghosts have been reported to mimic each other's actions. They alternate their attacks to confuse their prey.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>Either Twin can be angered and initiate an attack on their prey.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>The Twins will often interact with the environment at the same time.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>EMF Level 5, Spirit Box, Freezing Temperatures</p></section></div><span class="page-footer-number">53</span></article>
+		<article class="page-data" data-page="54"><div class="page-copy remake-ghost-detail"><h2>Wraith</h2><section class="ghost-info-section"><h3>Description</h3><p>Wraiths are one of the most dangerous ghosts you will find. It is also the only known ghost that has the ability of flight and has sometimes been known to travel through walls.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>Wraiths almost never touch the ground, meaning it can't be tracked by footsteps.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Wraiths are afraid of Salt and will actively avoid it.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>EMF Level 5, Spirit Box, D.O.T.S. Projector</p></section></div><span class="page-footer-number">54</span></article>
+		<article class="page-data" data-page="55"><div class="page-copy remake-ghost-detail"><h2>Yokai</h2><section class="ghost-info-section"><h3>Description</h3><p>Yokai are common ghosts that are attracted to human voices. They can usually be found haunting family homes.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>Talking near a Yokai will anger it, increasing the chance of an attack.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>When hunting, a Yokai can only hear voices close to it.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>Spirit Box, Ghost Orb, D.O.T.S. Projector</p></section></div><span class="page-footer-number">55</span></article>
+		<article class="page-data" data-page="56"><div class="page-copy remake-ghost-detail"><h2>Yurei</h2><section class="ghost-info-section"><h3>Description</h3><p>A Yurei is a ghost that has returned to the physical world, usually for the purpose of revenge or hatred.</p></section><section class="ghost-info-section"><h3>Strength</h3><p>Yureis have been known to have a stronger effect on people's sanity.</p></section><section class="ghost-info-section"><h3>Weakness</h3><p>Smudging the Yurei's place of death will trap it temporarily, reducing how much it wanders.</p></section><section class="ghost-info-section"><h3>Evidence</h3><p>Ghost Orb, Freezing Temperatures, D.O.T.S. Projector</p></section></div><span class="page-footer-number">56</span></article>
+		<article class="page-data" data-page="57">
+			<div class="page-copy remake-about-page">
+				<p class="about-eyebrow">JOURNAL+</p>
+				<h2>About this website</h2>
+				<p>Journal+ is a field journal for Phasmophobia. Mark evidence, compare ghost traits and look up equipment while you investigate.</p>
+				<p>Some images come from the game files and the Phasmophobia Wiki. Others were created for Journal+.</p>
+				<p class="about-disclaimer">This is a fan project and is not affiliated with or endorsed by Kinetic Games.</p>
+				<p>Found a mistake or have a suggestion? Share it in our <a href="https://discord.gg/nQyzPfHkj9" target="_blank" rel="noopener noreferrer">Discord server</a>, where you can also find my other projects.</p>
+				<p><strong>Last updated:</strong> December 07, 2026</p>
+			</div>
+			<span class="page-footer-number">57</span>
+		</article>
+		<article class="page-data" data-page="58"><div class="page-copy remake-about-settings"><h2>Settings</h2><div class="about-setting-list"><label class="evidence-setting-toggle"><input type="checkbox" id="page-flipping-animation" checked><span class="evidence-box" aria-hidden="true"></span><span>Page flipping animation</span></label><label class="evidence-setting-toggle"><input type="checkbox" id="page-flipping-sound" checked><span class="evidence-box" aria-hidden="true"></span><span>Page flipping sound</span></label><label class="evidence-setting-toggle"><input type="checkbox" id="dark-mode"><span class="evidence-box" aria-hidden="true"></span><span>Dark Mode</span></label><label class="evidence-setting-toggle"><input type="checkbox" id="turn-off-evidence-effects"><span class="evidence-box" aria-hidden="true"></span><span>Turn off evidence effects</span></label></div></div><span class="page-footer-number">58</span></article>
+	</section>
+	<script src="data.js"></script>
+	<script src="ghost-research.js"></script>
+	<script src="script.js" defer></script>
+</body>
+</html>
