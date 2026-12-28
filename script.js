@@ -449,7 +449,9 @@
 	}
 	function evidenceIcons(ghost) {
 		const confirmedEvidenceCount = Object.values(evidenceState).filter(state => state === 1).length;
-		if (confirmedEvidenceCount !== 2 || ghostConflicts(ghost)) return '';
+		const isMimic = ghost.name === 'The Mimic';
+		const evidenceTotal = isMimic ? 4 : 3;
+		if (confirmedEvidenceCount < 2 || confirmedEvidenceCount >= evidenceTotal || ghostConflicts(ghost)) return '';
 		return evidenceFor(ghost)
 			.filter(name => evidenceState[name] === 0)
 			.map(name => `<img class="evidence-icon" src="assets/${evidenceIconFiles[name]}" title="${escapeHTML(name)}${ghost.name === 'The Mimic' && name === 'Ghost Orb' ? '  |  false evidence' : ''}" alt="${escapeHTML(name)}${ghost.name === 'The Mimic' && name === 'Ghost Orb' ? ' (false evidence)' : ''}">`)
