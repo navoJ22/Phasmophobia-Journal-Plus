@@ -329,6 +329,17 @@ body.dark-mode .ghost-info .ghost-info-detail.ghost-info-weakness {
 	overflow-wrap: anywhere;
 }
 
+.ghost-info-detail ul {
+	margin: 4px 0 0;
+	padding-left: 1.3em;
+	list-style: disc;
+}
+
+.ghost-info-detail li {
+	margin: 2px 0;
+	overflow-wrap: anywhere;
+}
+
 .evidence-heading {
 	display: flex;
 	align-items: baseline;

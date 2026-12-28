@@ -451,9 +451,9 @@ const JOURNAL_DATA = {
         "Ultraviolet",
         "EMF Level 5"
       ],
-      "description": "A Goryo is a ghost with distinctive behavior that can be identified through evidence and investigation.",
-      "strength": "D.O.T.S. visible through camera only",
-      "weakness": "D.O.T.S. requires no player in the room",
+      "description": "When a Goryo passes through a D.O.T.S. Projector, its silhouette is only visible through a video camera with no player in the room.",
+      "strength": "A Goryo will usually only show itself on camera if there are no people nearby.",
+      "weakness": "They are rarely seen far from their place of death.",
       "ability": "Cannot normally change favorite room",
       "info": "Less likely to roam"
     },
@@ -736,9 +736,9 @@ const JOURNAL_DATA = {
         "Ghost Writing",
         "Freezing Temperatures"
       ],
-      "description": "A Moroi is a ghost with distinctive behavior that can be identified through evidence and investigation.",
-      "strength": "Curses players after certain audio interactions",
-      "weakness": "Sanity drains faster while cursed",
+      "description": "Moroi have risen from the grave to drain energy from the living. They can curse their victims, and sanity medication removes the curse.",
+      "strength": "The weaker their victims, the stronger the Moroi becomes.",
+      "weakness": "Moroi suffer from hyperosmia, weakening them for longer periods.",
       "ability": "Gets faster as average sanity drops",
       "info": "Can reach 2.25 m/s Incense blinds it for 7 seconds"
     },
@@ -1135,9 +1135,9 @@ const JOURNAL_DATA = {
         "Ultraviolet",
         "Ghost Writing"
       ],
-      "description": "A Poltergeist is a ghost with distinctive behavior that can be identified through evidence and investigation.",
-      "strength": "Can throw multiple objects at once",
-      "weakness": "Multiple throws drain sanity",
+      "description": "One of the most famous ghosts, the Poltergeist. Known to manipulate objects around it to spread fear into its victims.",
+      "strength": "Poltergeists can throw multiple objects at once, and with great force.",
+      "weakness": "With nothing to throw, Poltergeists become powerless.",
       "ability": "Throws objects frequently during hunts",
       "info": "Can throw objects farther More likely to throw props"
     },
@@ -1420,11 +1420,11 @@ const JOURNAL_DATA = {
         "Ghost Writing",
         "D.O.T.S. Projector"
       ],
-      "description": "A Thaye is a ghost with distinctive behavior that can be identified through evidence and investigation.",
-      "strength": "Starts very fast",
-      "weakness": "Ages during the contract",
-      "ability": "Gets slower as it ages",
-      "info": "Hunt threshold drops with age Activity drops with age No line-of-sight acceleration"
+      "description": "Thaye have been known to rapidly age over time, even in the afterlife. From what we've learned, they seem to deteriorate faster while within the presence of the living.",
+      "strength": "Upon entering the location, Thaye will become active, defensive and agile.",
+      "weakness": "Thaye will weaken over time, making them weaker, slower and less aggressive.",
+      "ability": "Can age up to 10 times when players are nearby. Each age reduces its speed, activity and hunt sanity threshold.",
+      "info": "No line-of-sight acceleration"
     },
     {
       "checks": {
@@ -1705,9 +1705,9 @@ const JOURNAL_DATA = {
         "Freezing Temperatures",
         "D.O.T.S. Projector"
       ],
-      "description": "A Yurei is a ghost with distinctive behavior that can be identified through evidence and investigation.",
-      "strength": "Can fully close a door with its ability",
-      "weakness": "Door ability causes sanity drain",
+      "description": "A Yurei is a ghost that has returned to the physical world, usually for the purpose of revenge or hatred.",
+      "strength": "Yureis have been known to have a stronger effect on people's sanity.",
+      "weakness": "Smudging the Yurei's place of death will trap it temporarily, reducing how much it wanders.",
       "ability": "Can produce EMF 2 at the door",
       "info": "Can move the front exit door outside hunts or events Incense can force it back to favorite room"
     }

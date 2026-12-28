@@ -443,7 +443,7 @@
 	const ghostTips = { Aswang: 'Break sight quickly: it reaches full chase speed unusually fast, but may end a hunt after finding someone in a proper hiding spot.', Banshee: 'In a group, watch who it follows. A unique scream on the parabolic microphone is the strongest confirmation.', Dayan: 'Its speed shifts with nearby player movement: stay still to slow it, or walk nearby to make it faster.', Deildegast: 'Move lots of loose items before a hunt. Its next hunt gets slower as more items have been handled.', Demon: 'It can start a hunt at any sanity. A hunt far sooner than normal after incense is a major clue.', Deogen: 'You cannot hide from it. Let it approach, then loop it once it slows to a crawl at close range.', Gallu: 'Its state changes alter speed and hunt threshold. Watch for odd salt behavior and changing pace.', Goryo: 'Check D.O.T.S. through a video camera from outside the room; it stays close to its original room.', Hantu: 'Turn off the breaker. In the cold it is faster, cannot accelerate from sight, and shows freezing breath.', Jinn: 'With the breaker on, it surges at range when it sees you, then slows once it gets close.', Kormos: 'Stay quiet, still, and keep electronics off. It relies heavily on movement, sound, and equipment to find you.', Mare: 'Keep lights on when possible. It favors darkness and may immediately switch a light back off.', Moroi: 'Its hunt speed rises as team sanity falls. Incense keeps it away longer than usual.', Myling: 'During a hunt, its footsteps become audible only when it is already very close.', Obake: 'Check UV quickly after interactions. A six-finger print or a brief hunt-model change gives it away.', Obambo: 'Its pace changes between hunts. Compare its speed in multiple chases rather than judging one pass.', Oni: 'Expect frequent, physical ghost events. It stays visibly solid for longer during a hunt.', Onryo: 'Treat flames as protection. Repeatedly extinguished flames can lead to an early hunt.', Phantom: 'A photo can make it vanish briefly; it also stays invisible longer between hunt blinks.', Poltergeist: 'Build a pile of objects. A burst that throws several items together is its defining tell.', Raiju: 'Active electronics make it faster and can let it hunt earlier. Move away from powered equipment to test it.', Revenant: 'It crawls while unaware, then instantly races once it detects a player. Break detection to survive.', Shade: 'It is quiet around players and will not start a hunt from the same room as someone.', Spirit: 'After incense, time the next hunt. It has the longest standard delay before it can try again.', Thaye: 'It begins fast and active, then ages into a slow, quiet ghost when players spend time nearby.', 'The Mimic': 'Always check for Ghost Orbs; its behavior can change because it copies other ghost types.', 'The Twins': 'Look for distant or paired interactions. Different hunt origins can also produce two distinct base speeds.', Wraith: 'Salt is definitive: it can pass through without leaving a footprint. A surprise EMF near a player also helps.', Yokai: 'Talking nearby can trigger an early hunt, but it has a very short range for hearing voices during one.', Yurei: 'Watch doors closely. A complete door close and its room-locking response to incense are the useful tells.' };
 	function quickTip(ghost) { return ghostTips[ghost.name] || 'Use the hunt profile and evidence together before making a call.'; }
 	function evidenceException(ghost) {
-		if (ghost.name === 'The Mimic') return 'Special evidence: Ghost Orbs are always visible, even on 0-evidence runs. They are false evidence, not one of its three journal evidences.';
+		if (ghost.name === 'The Mimic') return 'Special evidence: Ghost Orbs are always visible, even on 0-evidence runs.';
 		const forced = { Goryo: 'D.O.T.S. Projector', Deogen: 'Spirit Box', Moroi: 'Spirit Box', Hantu: 'Freezing Temperatures', Obake: 'Ultraviolet' }[ghost.name];
 		return forced ? `Always available on 1–2 evidence runs: ${forced}.` : '';
 	}
@@ -645,7 +645,7 @@
 	}
 
 	function decorateEvidenceMentions(root) {
-		const pattern = /\b(EMF Level 5|EMF 5 Reading|EMF Reading|Obake Fingerprints?|Fingerprints?|Footprints?|D\.O\.T\.S\.?(?:\s+Projector)?|DOTS Projector|Freezing Temperatures|Ghost Orbs?|Ghost Writing|Spirit Box|Ultraviolet|UV)\b/giu;
+		const pattern = /\b(EMF Level 5|EMF 5 Reading|EMF Reading|Obake Fingerprints?|Fingerprints?|Footprints?|D\.O\.T\.S\.(?:\s+Projector)?|DOTS(?:\s+Projector)?|Freezing Temperatures|Ghost Orbs?|Ghost Writing|Spirit Box|Ultraviolet|UV)(?!\w)/giu;
 		const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
 		const textNodes = [];
 		while (walker.nextNode()) {
@@ -668,7 +668,6 @@
 				const found = match[0];
 				const evidenceName = /EMF/i.test(found) ? 'EMF Level 5'
 					: /D\.?O\.?T\.?S/i.test(found) ? 'D.O.T.S. Projector'
-					: /DOTS/i.test(found) ? 'D.O.T.S. Projector'
 					: /Freezing/i.test(found) ? 'Freezing Temperatures'
 					: /Ghost Orb/i.test(found) ? 'Ghost Orb'
 					: /Ghost Writing/i.test(found) ? 'Ghost Writing'
@@ -786,13 +785,35 @@
 			return safe.replace(new RegExp(`(${escaped})`, 'giu'), '<mark class="search-highlight">$1</mark>');
 		};
 		const details = rightSideGhostCards(ghost);
+		const formatDetailValue = value => {
+			const parts = [];
+			let lines = [];
+			let bullets = [];
+			const flush = () => {
+				if (lines.length) parts.push(`<p>${highlight(lines.join('\n'))}</p>`);
+				if (bullets.length) parts.push(`<ul>${bullets.map(item => `<li>${highlight(item)}</li>`).join('')}</ul>`);
+				lines = [];
+				bullets = [];
+			};
+			for (const line of value.split('\n')) {
+				if (line.startsWith('- ')) {
+					if (lines.length) flush();
+					bullets.push(line.slice(2));
+				} else {
+					if (bullets.length) flush();
+					lines.push(line);
+				}
+			}
+			flush();
+			return parts.join('');
+		};
 		const renderDetails = text => text.split(/\n\n+/).map(block => {
 			const separator = block.indexOf('\n');
 			if (separator < 0) return `<p>${highlight(block)}</p>`;
 			const label = block.slice(0, separator).replace(/:\s*$/, '');
 			const value = block.slice(separator + 1);
 			const tone = label.toLowerCase() === 'strength' ? ' ghost-info-strength' : label.toLowerCase() === 'weakness' ? ' ghost-info-weakness' : '';
-			return `<div class="ghost-info-detail${tone}"><strong>${highlight(label)}</strong><p>${highlight(value)}</p></div>`;
+			return `<div class="ghost-info-detail${tone}"><strong>${highlight(label)}</strong>${formatDetailValue(value)}</div>`;
 		}).join('');
 		ghostInfo.innerHTML = `<h2>${highlight(ghost.name)}</h2>${details.map(([heading, text]) => `<section class="ghost-info-section">${heading ? `<h3>${highlight(heading)}</h3>` : ''}${renderDetails(text)}</section>`).join('')}`;
 		ghostInfo.hidden = false;
