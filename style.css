@@ -3550,3 +3550,127 @@ body.evidence-effects-off .journal-danger-term {
 	font-weight: inherit !important;
 	text-shadow: none !important;
 }
+
+/* Keep ghost indicators with their names and fit the grid to the page. */
+.page-copy.ghost-page {
+	min-height: 0;
+	scrollbar-width: none;
+}
+
+.page-copy.ghost-page::-webkit-scrollbar {
+	display: none;
+}
+
+.page-copy:has(.evidence-settings) {
+	scrollbar-width: none;
+}
+
+.page-copy:has(.evidence-settings)::-webkit-scrollbar {
+	display: none;
+}
+
+.page-copy.ghost-page .ghost-list,
+.page-copy.ghost-page .ghost-list:has(.ghost-speed-line, .ghost-sanity-line, .ghost-evidence-icons) {
+	flex: 1 1 0;
+	min-height: 0;
+	height: auto;
+	grid-auto-rows: minmax(0, 1fr);
+}
+
+.page-copy.ghost-page .ghost-name {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 1px;
+	padding: 1px 2px;
+}
+
+.ghost-name-main {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex-wrap: wrap;
+	column-gap: 3px;
+	max-width: 100%;
+}
+
+.page-copy.ghost-page .ghost-evidence-icons {
+	margin: 0;
+}
+
+.page-copy.ghost-page .ghost-evidence-icons img {
+	width: 13px;
+	height: 13px;
+}
+
+.page-copy.ghost-page .ghost-speed-line,
+.page-copy.ghost-page .ghost-sanity-line {
+	line-height: 1;
+}
+
+/* Keep checkbox marks inside their boxes and wrap labels as complete units. */
+.evidence-settings .display-toggles,
+.evidence-settings.has-legends .display-toggles {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+}
+
+.evidence-settings .display-toggles label,
+.evidence-settings.has-legends .display-toggles label {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	width: auto;
+	margin: 0;
+	font-size: 13px;
+	white-space: nowrap;
+}
+
+.evidence-settings .display-toggles label .evidence-box {
+	width: 18px;
+	height: 18px;
+	flex: 0 0 18px;
+}
+
+.evidence-settings .display-toggles input:checked + .evidence-box::after {
+	left: 4px;
+	height: 11px;
+}
+
+.evidence-option .evidence-box,
+.evidence-settings .evidence-box,
+.about-setting-list .evidence-box {
+	box-sizing: border-box;
+	color: #000;
+}
+
+body.dark-mode .evidence-option .evidence-box,
+body.dark-mode .evidence-settings .evidence-box,
+body.dark-mode .about-setting-list .evidence-box {
+	color: #d0d0d0;
+}
+
+.evidence-option.confirmed .evidence-box::before,
+.evidence-settings input:checked + .evidence-box::before,
+.about-setting-list input:checked + .evidence-box::before {
+	content: none;
+}
+
+.evidence-option.confirmed .evidence-box::after,
+.evidence-settings input:checked + .evidence-box::after,
+.about-setting-list input:checked + .evidence-box::after {
+	content: "";
+	position: absolute;
+	box-sizing: border-box;
+	width: 6px;
+	height: 12px;
+	left: 5px;
+	top: 0;
+	background: transparent !important;
+	border: solid currentColor;
+	border-width: 0 2px 2px 0;
+	transform: rotate(45deg);
+}

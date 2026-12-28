@@ -88,9 +88,10 @@
 	let activeEvidenceDetail = null;
 	let ghostListPreviewState = null;
 	let ghostInfoRenderKey = null;
-	let showEvidenceIcons = savedDisplaySettings.showEvidenceIcons !== false;
-	let showGhostSpeed = savedDisplaySettings.showGhostSpeed === true;
-	let showSanityLevel = savedDisplaySettings.showSanityLevel === true;
+	const displayOptionsInitialized = savedDisplaySettings.displayOptionsVersion === 2;
+	let showEvidenceIcons = displayOptionsInitialized && savedDisplaySettings.showEvidenceIcons === true;
+	let showGhostSpeed = displayOptionsInitialized && savedDisplaySettings.showGhostSpeed === true;
+	let showSanityLevel = displayOptionsInitialized && savedDisplaySettings.showSanityLevel === true;
 	let pageFlipAnimation = savedDisplaySettings.pageFlipAnimation !== false;
 	let pageFlipSound = savedDisplaySettings.pageFlipSound !== false;
 	let evidenceEffectsOff = savedDisplaySettings.evidenceEffectsOff === true;
@@ -112,9 +113,10 @@
 	}
 	function saveDisplaySettings() {
 		try {
-			localStorage.setItem('journalPlusDisplaySettings', JSON.stringify({ showEvidenceIcons, showGhostSpeed, showSanityLevel, pageFlipAnimation, pageFlipSound, darkMode, evidenceEffectsOff }));
+			localStorage.setItem('journalPlusDisplaySettings', JSON.stringify({ displayOptionsVersion: 2, showEvidenceIcons, showGhostSpeed, showSanityLevel, pageFlipAnimation, pageFlipSound, darkMode, evidenceEffectsOff }));
 		} catch { /* Storage may be unavailable for local files. */ }
 	}
+	if (!displayOptionsInitialized) saveDisplaySettings();
 	function syncSettingsMarkup(markup) {
 		const wrapper = document.createElement('div');
 		wrapper.innerHTML = markup;
@@ -690,6 +692,13 @@
 		});
 	}
 
+	function ghostNameMarkup(ghost, research, showIndicators = true) {
+		const sanity = showIndicators && showSanityLevel ? ghostSanity(ghost, research) : '';
+		const icons = showIndicators && showEvidenceIcons ? `<span class="ghost-evidence-icons">${evidenceIcons(ghost)}</span>` : '';
+		const speed = showIndicators && showGhostSpeed ? ghostSpeed(research, ghost) : '';
+		return `${sanity}<span class="ghost-name-main"><span class="ghost-label">${escapeHTML(ghost.name)}</span>${icons}</span>${speed}`;
+	}
+
 	function renderGhostList(showIndicators = spread === 12) {
 		const query = searchTerm.trim().toLowerCase();
 		document.querySelectorAll('.ghost-search').forEach(input => { input.value = searchTerm; });
@@ -715,7 +724,7 @@
 			button.classList.toggle('evidence-conflict', evidenceMismatch || Boolean(hoverMismatch));
 			button.classList.toggle('search-match', Boolean(query && match));
 			button.setAttribute('aria-pressed', String(marked === 1));
-			button.innerHTML = `${showIndicators && showSanityLevel ? ghostSanity(ghost, research) : ''}<span class="ghost-label">${escapeHTML(name)}</span>${showIndicators && showEvidenceIcons ? `<span class="ghost-evidence-icons">${evidenceIcons(ghost)}</span>` : ''}${showIndicators && showGhostSpeed ? ghostSpeed(research, ghost) : ''}`;
+			button.innerHTML = ghostNameMarkup(ghost, research, showIndicators);
 		});
 	}
 
@@ -986,7 +995,7 @@
 			const ghost = ghostData.find(item => item.name === button.dataset.ghost);
 			if (!ghost) return;
 			const research = researchFor(ghost);
-			button.innerHTML = `${showSanityLevel ? ghostSanity(ghost, research) : ''}<span class="ghost-label">${escapeHTML(ghost.name)}</span>${showEvidenceIcons ? `<span class="ghost-evidence-icons">${evidenceIcons(ghost)}</span>` : ''}${showGhostSpeed ? ghostSpeed(research, ghost) : ''}`;
+			button.innerHTML = ghostNameMarkup(ghost, research);
 		});
 		return wrapper.innerHTML;
 	}
