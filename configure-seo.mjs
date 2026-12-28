@@ -48,6 +48,7 @@ const metadata = `<!-- SEO:START -->
 	<meta property="og:description" content="${escapeHTML(description)}">
 	<meta property="og:url" content="${escapeHTML(site.href)}">
 	<meta property="og:image" content="${escapeHTML(image)}">
+	${site.protocol === 'https:' ? `<meta property="og:image:secure_url" content="${escapeHTML(image)}">` : ''}
 	<meta property="og:image:type" content="image/png">
 	<meta property="og:image:width" content="1920">
 	<meta property="og:image:height" content="1080">
